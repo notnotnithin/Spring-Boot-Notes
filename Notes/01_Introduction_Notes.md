@@ -8,7 +8,7 @@ Source: https://drive.google.com/file/d/1J-RxhAg6gQXthbfcB2HOYIwOIt3qcji2/view?u
 
 Before we talk about Spring or Spring Boot, we first need to understand the **Servlet** and the **Servlet Container**. Every later topic is the answer to a problem you will see here.
 
-![Evolution](diagrams/01_Introduction_Notes-03.png)
+![Evolution](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/01_Introduction_Notes-03.png)
 
 ## 1. Servlet and Servlet Container
 
@@ -17,7 +17,7 @@ Before we talk about Spring or Spring Boot, we first need to understand the **Se
 - A **Servlet Container** (for example **Tomcat**) is what **manages the servlets**: it creates them, calls them and controls their lifecycle. Our application is deployed inside it.
 - **`web.xml`** is the configuration file the container reads to decide **which servlet to invoke** for which URL (the servlet mappings).
 
-![Servlet flow](diagrams/01_Introduction_Notes-01.png)
+![Servlet flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/01_Introduction_Notes-01.png)
 
 ### Servlet code
 
@@ -170,7 +170,7 @@ The other big strength is the **huge number of integrations** with other framewo
 
 ## 3. How Spring MVC handles a request
 
-![Spring MVC flow](diagrams/01_Introduction_Notes-02.png)
+![Spring MVC flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/01_Introduction_Notes-02.png)
 
 1. **Choose the controller:** the `DispatcherServlet` (the single front controller; every request goes through it) uses **HandlerMapping** to find the right controller for the URL.
 2. **Create an instance** of that controller, together with its dependencies.

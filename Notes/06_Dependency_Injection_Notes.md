@@ -11,7 +11,7 @@ Sources: https://drive.google.com/file/d/1X04R94t_JHLABFC58MKL7rgh5XuFSSrK/view?
 - Using DI we can make our class **independent of its dependencies.**
 - It helps to **remove the dependency on a concrete implementation** and **inject the dependencies from an external source.**
 
-![DI idea](diagrams/06_Dependency_Injection_Notes-01.png)
+![DI idea](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/06_Dependency_Injection_Notes-01.png)
 
 ### The problem first
 
@@ -260,7 +260,7 @@ The dependencies of some of the beans in the application context form a cycle:
 
 (Spring Boot prohibits circular references by default. Verified: field-injected cycle fails with `BeanCurrentlyInCreationException`; setting `spring.main.allow-circular-references=true` makes it start, but that is a last resort, not a fix. Constructor injection cycles always fail because neither object can be built first.)
 
-![Solutions](diagrams/06_Dependency_Injection_Notes-02.png)
+![Solutions](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/06_Dependency_Injection_Notes-02.png)
 
 **Solutions:**
 

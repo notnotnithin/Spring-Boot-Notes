@@ -8,7 +8,7 @@ Source: https://drive.google.com/file/d/14R3BOVfHs2rP9wyPKVAk9WcEaksVZnI5/view?u
 
 ## 1. Parts of a response
 
-![HTTP code families](diagrams/20_Response_Entity_and_Response_Codes_Notes-01.png)
+![HTTP code families](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/20_Response_Entity_and_Response_Codes_Notes-01.png)
 
 A response generally contains **3 parts:**
 

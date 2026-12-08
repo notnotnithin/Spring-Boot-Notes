@@ -72,7 +72,7 @@ public UsernamePasswordAuthenticationToken convert(HttpServletRequest request) {
 
 If the form based authentication flow ([35](35_Security_Part3_Form_Based_Authentication_Notes.md)) is understood properly, this one is very similar. Within the Security Filter Chain:
 
-![Basic flow](diagrams/36_Security_Part4_Basic_Authentication_Notes-01.png)
+![Basic flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/36_Security_Part4_Basic_Authentication_Notes-01.png)
 
 1. `BasicAuthenticationFilter` decodes the header and builds an **unauthenticated `UsernamePasswordAuthenticationToken`.**
 2. `AuthenticationManager` / `ProviderManager` hands it to `DaoAuthenticationProvider`, which loads the user via `UserDetailsService` and checks the password with the `PasswordEncoder`.

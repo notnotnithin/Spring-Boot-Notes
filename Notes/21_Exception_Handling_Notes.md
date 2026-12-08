@@ -8,7 +8,7 @@ Sources: https://drive.google.com/file/d/1TczdAMC2Lcj8ZP6ecS9ruLneEAuIzf-v/view?
 
 ## 1. Classes involved in handling an exception
 
-![Resolver hierarchy](diagrams/21_Exception_Handling_Notes-01.png)
+![Resolver hierarchy](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/21_Exception_Handling_Notes-01.png)
 
 | Class | Role |
 |---|---|
@@ -21,7 +21,7 @@ Sources: https://drive.google.com/file/d/1TczdAMC2Lcj8ZP6ecS9ruLneEAuIzf-v/view?
 
 ### Sequence when any exception occurs
 
-![Sequence](diagrams/21_Exception_Handling_Notes-02.png)
+![Sequence](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/21_Exception_Handling_Notes-02.png)
 
 ## 2. Seeing the flow with an example (no handling at all)
 

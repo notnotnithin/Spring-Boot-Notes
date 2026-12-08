@@ -23,7 +23,7 @@ It is a **stateless** authentication method: the server keeps no session. A JWT 
 3. Token validation
 4. Refresh token
 
-![JWT filters](diagrams/38_Security_Part6_JWT_Implementation_Notes-01.png)
+![JWT filters](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/38_Security_Part6_JWT_Implementation_Notes-01.png)
 
 ## 2. First: user creation (dynamic)
 

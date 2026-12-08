@@ -19,7 +19,7 @@ There are **two kinds** in this note:
 
 ## 2. Interceptor before the request reaches the controller: `HandlerInterceptor`
 
-![Interceptor flow](diagrams/17_Custom_Interceptors_Notes-01.png)
+![Interceptor flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/17_Custom_Interceptors_Notes-01.png)
 
 The `DispatcherServlet` (see [01 Introduction](01_Introduction_Notes.md)) finds the controller and, before calling it, runs the interceptors.
 

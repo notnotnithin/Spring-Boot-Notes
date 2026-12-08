@@ -110,7 +110,7 @@ Transaction management in Spring Boot **uses AOP** (see [11 AOP](11_AOP_Notes.md
 1. It uses a **pointcut expression** to find the methods or classes which have `@Transactional`, like `@within(org.springframework.transaction.annotation.Transactional)` (and `@annotation(...)` for methods).
 2. Once the pointcut matches, an **`Around` type advice** runs. The advice **invokes the `invokeWithinTransaction` method** present in the **`TransactionInterceptor`** class. It executes before and after the join point.
 
-![Flow](diagrams/12_Transactional_Part1_Notes-01.png)
+![Flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/12_Transactional_Part1_Notes-01.png)
 
 ```java
 @RestController

@@ -130,7 +130,7 @@ Useful attributes: `name`, `unique`, `nullable`, `length`, `precision` / `scale`
 
 ## 3. Primary keys
 
-![Key choices](diagrams/26_JPA_Part5_DTO_to_Table_Notes-01.png)
+![Key choices](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/26_JPA_Part5_DTO_to_Table_Notes-01.png)
 
 ### 3.1 `@Id` and `@GeneratedValue`
 

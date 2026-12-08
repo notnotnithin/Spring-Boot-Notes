@@ -18,7 +18,7 @@ Prerequisite: [26 JPA Part 5](26_JPA_Part5_DTO_to_Table_Notes.md). An **associat
 
 One entity (A) references **only one instance** of another entity (B), and the reference exists **in one direction only:** from the parent (A) to the child (B).
 
-![One to one](diagrams/27_JPA_Part6_One_to_One_Notes-01.png)
+![One to one](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/27_JPA_Part6_One_to_One_Notes-01.png)
 
 ```java
 @Table(name = "user_details")
@@ -121,7 +121,7 @@ public class UserAddressCK {
 
 **Without a `CascadeType`, any operation on the parent does not affect the child entity.** Managing child entities explicitly can be error prone.
 
-![Cascade types](diagrams/27_JPA_Part6_One_to_One_Notes-02.png)
+![Cascade types](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/27_JPA_Part6_One_to_One_Notes-02.png)
 
 ### `CascadeType.PERSIST`
 

@@ -42,7 +42,7 @@ public class UserDetails {
 }
 ```
 
-![Method name anatomy](diagrams/29_JPA_Part8_Derived_and_JPQL_Notes-01.png)
+![Method name anatomy](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/29_JPA_Part8_Derived_and_JPQL_Notes-01.png)
 
 ```java
 @Repository
@@ -270,7 +270,7 @@ List<UserDetails> findUserDetailsWithAddress(@Param("userFirstName") String user
 
 ## 3. The N+1 problem and its solutions
 
-![N+1](diagrams/29_JPA_Part8_Derived_and_JPQL_Notes-02.png)
+![N+1](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/29_JPA_Part8_Derived_and_JPQL_Notes-02.png)
 
 **Problem:** say 1 user can have many addresses, and our query can fetch **more than 1 user.** For **N** users:
 

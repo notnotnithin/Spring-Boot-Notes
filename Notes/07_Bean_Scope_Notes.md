@@ -8,7 +8,7 @@ Sources: https://drive.google.com/file/d/1mx9uh0eNiRpL-PRKSm-l3cJi4AITQ_HL/view?
 
 **Scope** answers: *how many objects of this bean are created, and for how long does each live?*
 
-![Scopes](diagrams/07_Bean_Scope_Notes-01.png)
+![Scopes](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/07_Bean_Scope_Notes-01.png)
 
 | Scope | Instances | Created |
 |---|---|---|

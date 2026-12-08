@@ -64,7 +64,7 @@ public class MySQLConnection {
 }
 ```
 
-![Profile](diagrams/10_Profile_Notes-01.png)
+![Profile](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/10_Profile_Notes-01.png)
 
 During application startup, we tell Spring Boot which profile to pick using **`spring.profiles.active`**:
 

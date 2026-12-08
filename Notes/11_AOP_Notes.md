@@ -24,7 +24,7 @@ Dependency to add in `pom.xml`:
 </dependency>
 ```
 
-![Concepts](diagrams/11_AOP_Notes-03.png)
+![Concepts](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/11_AOP_Notes-03.png)
 
 ## 2. First example
 
@@ -309,7 +309,7 @@ Two questions: **how does the interception work?** and **what if we have thousan
 
 ### 6.1 At application startup
 
-![Startup](diagrams/11_AOP_Notes-01.png)
+![Startup](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/11_AOP_Notes-01.png)
 
 1. Look for `@Aspect` annotated classes.
 2. **Parse the pointcut expressions** (done by the `PointcutParser` class) and **store them in an efficient data structure or cache** after parsing, so matching is cheap later.
@@ -321,7 +321,7 @@ So the matching is done **once at startup**, not on every call. Beans that match
 
 ### 6.2 When a request comes in
 
-![Runtime](diagrams/11_AOP_Notes-02.png)
+![Runtime](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/11_AOP_Notes-02.png)
 
 The bean that gets injected is actually the **proxy.** When the caller invokes the method, the proxy runs the advice, calls the real object, and runs the after advice.
 

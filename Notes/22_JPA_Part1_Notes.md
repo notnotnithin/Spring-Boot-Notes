@@ -16,7 +16,7 @@ JDBC provides an **interface** to:
 - **query** the DB
 - **process the result**
 
-![JDBC layers](diagrams/22_JPA_Part1_Notes-01.png)
+![JDBC layers](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/22_JPA_Part1_Notes-01.png)
 
 The **actual implementation** is provided by the **specific DB drivers:**
 
@@ -102,7 +102,7 @@ But there is so much **boilerplate code:**
 
 ## 2. JDBC with Spring Boot: `JdbcTemplate`
 
-![Boilerplate removed](diagrams/22_JPA_Part1_Notes-02.png)
+![Boilerplate removed](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/22_JPA_Part1_Notes-02.png)
 
 `pom.xml`:
 

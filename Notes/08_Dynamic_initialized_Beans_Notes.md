@@ -52,7 +52,7 @@ UnsatisfiedDependencyException: Error creating bean with name 'user'
 
 Two beans of the type `Order` exist, Spring cannot choose (see [06 Dependency Injection](06_Dependency_Injection_Notes.md)). `@Primary` would fix it but it is **static**, decided at compile time. Two dynamic solutions follow.
 
-![Dynamic bean](diagrams/08_Dynamic_initialized_Beans_Notes-01.png)
+![Dynamic bean](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/08_Dynamic_initialized_Beans_Notes-01.png)
 
 ## 2. 1st solution: inject both with `@Qualifier` and choose at run time
 

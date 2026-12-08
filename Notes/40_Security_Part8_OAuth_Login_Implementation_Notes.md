@@ -65,7 +65,7 @@ When we access `/users` through **Postman** (not through the browser), we are ta
 
 ## 2. What happens inside (the authorization code flow in Spring Security)
 
-![OAuth login flow](diagrams/40_Security_Part8_OAuth_Login_Implementation_Notes-01.png)
+![OAuth login flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/40_Security_Part8_OAuth_Login_Implementation_Notes-01.png)
 
 1. `GET localhost:8080` (not authenticated). **`DefaultLoginPageGeneratingFilter`** generates the login page that **returns the list of the supported authorization servers** (built from the registrations in `application.properties`).
 2. The user clicks one of them. The request goes to **`/oauth2/authorization/{registration_id}`** (the `registration_id` is `auth0` or `gitlab`, what we named in `application.properties`).

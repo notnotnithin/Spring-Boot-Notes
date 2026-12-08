@@ -36,7 +36,7 @@ Higher isolation means fewer anomalies but **more locking and less concurrency.*
 
 **Transaction A reads the uncommitted data of another transaction.** If the other transaction gets **rolled back**, the uncommitted data read by A is known as a **dirty read.**
 
-![Dirty read](diagrams/14_Transactional_Part3_Notes-01.png)
+![Dirty read](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/14_Transactional_Part3_Notes-01.png)
 
 | Time | Transaction A | Transaction B | DB row |
 |---|---|---|---|
@@ -71,7 +71,7 @@ A: read rows where ID > 0 and ID < 5   -> 3 rows (ID 1, 2, 3)   (a phantom row a
 A: COMMIT
 ```
 
-![Non-repeatable and phantom](diagrams/14_Transactional_Part3_Notes-02.png)
+![Non-repeatable and phantom](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/14_Transactional_Part3_Notes-02.png)
 
 The difference: non-repeatable read is about **an existing row changing** (an update), phantom read is about **new rows appearing** (an insert, or a delete).
 

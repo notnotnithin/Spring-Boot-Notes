@@ -6,7 +6,7 @@
 
 Sources: https://drive.google.com/file/d/1YrkztBBsuf7vq--0npU_KG931RlCEjLx/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1xWhI8B3t9vX1ya5nPelg4jnIXd8VeosO/view?usp=drive_link.
 
-![Annotations overview](diagrams/04_Annotations_Notes-01.png)
+![Annotations overview](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/04_Annotations_Notes-01.png)
 
 ## 1. `@Controller`
 

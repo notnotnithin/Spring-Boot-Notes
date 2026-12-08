@@ -108,7 +108,7 @@ public class UserDetailsService {
 }
 ```
 
-![Two sessions](diagrams/24_JPA_Part3_First_Level_Cache_Notes-01.png)
+![Two sessions](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/24_JPA_Part3_First_Level_Cache_Notes-01.png)
 
 What the console shows:
 

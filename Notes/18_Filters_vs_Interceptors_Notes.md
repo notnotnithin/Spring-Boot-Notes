@@ -11,7 +11,7 @@ Source: https://drive.google.com/file/d/1mFhfPQ5NH7kl4hghdw02B-cGe4Eyzosa/view?u
 - **Filter:** intercepts the HTTP request and response **before they reach the servlet.** It is a **Servlet (Jakarta EE) feature.**
 - **Interceptor:** is **specific to the Spring framework** and intercepts the HTTP request and response **before they reach the controller.**
 
-![Where they sit](diagrams/18_Filters_vs_Interceptors_Notes-01.png)
+![Where they sit](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/18_Filters_vs_Interceptors_Notes-01.png)
 
 ### What is a servlet
 

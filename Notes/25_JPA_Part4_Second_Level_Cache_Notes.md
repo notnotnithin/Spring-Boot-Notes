@@ -51,7 +51,7 @@ From the previous part we know that **each HTTP request creates a different `Ent
 
 ## 2. Second level (L2) caching: the goal
 
-![L1 and L2](diagrams/25_JPA_Part4_Second_Level_Cache_Notes-01.png)
+![L1 and L2](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/25_JPA_Part4_Second_Level_Cache_Notes-01.png)
 
 The **second level cache lives at the `EntityManagerFactory` level, so it is shared by all sessions** (all HTTP requests and all users). A second GET for the same row is served from L2 without touching the DB.
 

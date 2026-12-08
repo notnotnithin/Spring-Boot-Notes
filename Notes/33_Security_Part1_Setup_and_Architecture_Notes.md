@@ -19,11 +19,11 @@ That is where **Spring Boot Security** comes into the picture.
 
 In [18 Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) we saw what filters are and where exactly they fit: the servlet container (Tomcat) runs a **chain of filters** before the `DispatcherServlet`. Spring Security adds **one filter into that chain (the `SecurityFilterChain`)**, and inside it there is a chain of **security filters.**
 
-![Where Spring Security sits](diagrams/33_Security_Part1_Setup_and_Architecture_Notes-01.png)
+![Where Spring Security sits](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/33_Security_Part1_Setup_and_Architecture_Notes-01.png)
 
 Within the Security Filter Chain, the flow is:
 
-![Authentication architecture](diagrams/33_Security_Part1_Setup_and_Architecture_Notes-02.png)
+![Authentication architecture](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/33_Security_Part1_Setup_and_Architecture_Notes-02.png)
 
 | # | Step |
 |---|---|

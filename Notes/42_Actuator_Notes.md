@@ -8,7 +8,7 @@ Source: https://drive.google.com/file/d/1cwQnr2E24hQlt9x-3yo5QiNb9wmk3Ldy/view?u
 
 **Actuator provides production ready endpoints to monitor and manage the Spring Boot application.**
 
-![Actuator overview](diagrams/42_Actuator_Notes-01.png)
+![Actuator overview](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/42_Actuator_Notes-01.png)
 
 ## 1. Project setup
 

@@ -53,14 +53,14 @@ Maven is **convention based**: follow the standard structure and commands, and i
 
 ## 2. Build lifecycle
 
-![Lifecycle](diagrams/03_Maven_and_its_Lifecycle_Notes-01.png)
+![Lifecycle](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/03_Maven_and_its_Lifecycle_Notes-01.png)
 
 A lifecycle is an ordered list of **phases.** Each phase has **goals** (tasks done by plugins) attached to it.
 
 - If you run the **`package`** phase, **all its previous phases run first** (`validate`, `compile`, `test`, then `package`).
 - If you run a **specific goal of a phase**, then all the goals of the previous phases **plus** the goals of the current phase that come before the one you named will run.
 
-![Phases chain](diagrams/03_Maven_and_its_Lifecycle_Notes-02.png)
+![Phases chain](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/03_Maven_and_its_Lifecycle_Notes-02.png)
 
 ### 2.1 `mvn validate`
 

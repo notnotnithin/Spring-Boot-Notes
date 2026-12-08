@@ -14,7 +14,7 @@ It **tells the client what next action it can perform on a particular item.**
 
 Example flow of a user:
 
-![User states and APIs](diagrams/19_HATEOAS_Notes-01.png)
+![User states and APIs](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/19_HATEOAS_Notes-01.png)
 
 - `POST /adduser` creates an **unverified user.**
 - From there: `GET /getuser`, `DELETE /removeuser`, or **verify** the user.

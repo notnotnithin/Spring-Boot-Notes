@@ -55,7 +55,7 @@ The method annotated with `@Async` must be **public**, because AOP interception 
 
 **The transaction context does not transfer from the caller thread to the new thread** created by `@Async` (a transaction is bound to a thread).
 
-![Thread boundary](diagrams/16_Async_Annotation_Part2_Notes-01.png)
+![Thread boundary](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/16_Async_Annotation_Part2_Notes-01.png)
 
 **Use case 1:** a `@Transactional` method calls an `@Async` method of another class:
 

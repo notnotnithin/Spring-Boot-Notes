@@ -8,7 +8,7 @@ Sources: https://drive.google.com/file/d/1BhvfTIqMuOBMNDmrtDrLhmrt3X5V9D14/view?
 
 ## 1. Hierarchy of transaction managers
 
-![Hierarchy](diagrams/13_Transactional_Part2_Notes-01.png)
+![Hierarchy](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/13_Transactional_Part2_Notes-01.png)
 
 | Type | Role |
 |---|---|
@@ -220,7 +220,7 @@ public class UserDAO {
 
 When we try to create a new transaction, it first checks the **propagation** value that is set. It tells **whether we have to create a new transaction or not**, depending on whether a parent transaction already exists (for example, one `@Transactional` method calling another through a bean).
 
-![Propagation matrix](diagrams/13_Transactional_Part2_Notes-02.png)
+![Propagation matrix](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/13_Transactional_Part2_Notes-02.png)
 
 ### 3.1 `REQUIRED` (default)
 

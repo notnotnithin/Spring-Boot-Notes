@@ -68,7 +68,7 @@ public class UserController {
 
 As soon as the user clicks "Claim My Money", an **unwanted operation is executed:** the browser **appends the cookies (the session) too,** so the server thinks it is the user.
 
-![CSRF](diagrams/32_Attacks_Notes-01.png)
+![CSRF](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/32_Attacks_Notes-01.png)
 
 ### Protection from CSRF
 
@@ -153,7 +153,7 @@ It is **not an attack** but a **security feature** that restricts web pages from
 
 **Origin = protocol + domain + port.**
 
-![Origins](diagrams/32_Attacks_Notes-02.png)
+![Origins](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/32_Attacks_Notes-02.png)
 
 Examples:
 

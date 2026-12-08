@@ -113,7 +113,7 @@ It looks very simple, but **what is happening inside?**
 
 ## 3. JPA architecture and the components involved
 
-![JPA architecture](diagrams/23_JPA_Part2_Setup_and_Architecture_Notes-01.png)
+![JPA architecture](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/23_JPA_Part2_Setup_and_Architecture_Notes-01.png)
 
 `Persistence Unit` (1) is used to create an `EntityManagerFactory` (1:1), which creates many `EntityManager`s (1:Many); each `EntityManager` manages one `PersistenceContext` (1:1) holding many entities; the JPQL for those entities goes to the **Dialect**, which produces **SQL**, sent through the **JDBC driver** to the **DB.**
 
@@ -333,7 +333,7 @@ public class UserDetailsService {
 
 ## 4. Life cycle of an entity in the persistence context
 
-![Entity life cycle](diagrams/23_JPA_Part2_Setup_and_Architecture_Notes-02.png)
+![Entity life cycle](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/23_JPA_Part2_Setup_and_Architecture_Notes-02.png)
 
 | State | Meaning | How it gets there |
 |---|---|---|

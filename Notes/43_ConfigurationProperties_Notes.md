@@ -33,7 +33,7 @@ public class DBConnection {
 
 It **maps configuration (from `application.properties`) into a Java object.** It makes the configuration **structured, reusable and validated.**
 
-![Binding](diagrams/43_ConfigurationProperties_Notes-01.png)
+![Binding](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/43_ConfigurationProperties_Notes-01.png)
 
 ```properties
 user.name=test_username

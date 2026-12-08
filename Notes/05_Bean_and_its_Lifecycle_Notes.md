@@ -154,7 +154,7 @@ With `@Lazy`, `initializing Order` is not printed at startup; it appears only wh
 
 ## 3. Lifecycle of a bean
 
-![Bean lifecycle](diagrams/05_Bean_and_its_Lifecycle_Notes-01.png)
+![Bean lifecycle](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/05_Bean_and_its_Lifecycle_Notes-01.png)
 
 **Step 1: invoke the IoC container.** During application startup Spring Boot invokes the IoC container (`ApplicationContext` provides the implementation of the IoC container). The container uses the **configuration and `@ComponentScan`** to find the classes for which beans need to be created. (You can see it in the startup log: Tomcat starts, then `Root WebApplicationContext: initialization completed`.)
 

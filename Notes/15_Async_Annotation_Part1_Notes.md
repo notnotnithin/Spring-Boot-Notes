@@ -31,7 +31,7 @@ ThreadPoolExecutor poolTaskExecutor = new ThreadPoolExecutor(
         new ArrayBlockingQueue<>(queueSize));
 ```
 
-![How the pool grows](diagrams/15_Async_Annotation_Part1_Notes-02.png)
+![How the pool grows](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/15_Async_Annotation_Part1_Notes-02.png)
 
 How `ThreadPoolExecutor` reacts to a new task: **fill the core threads first, then fill the queue, only then create extra threads up to the max, and after that reject.** (More on this in the Java multithreading notes, thread pools.)
 
@@ -104,7 +104,7 @@ protected Executor getDefaultExecutor(@Nullable BeanFactory beanFactory) {
 }
 ```
 
-![Executor choice](diagrams/15_Async_Annotation_Part1_Notes-01.png)
+![Executor choice](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/15_Async_Annotation_Part1_Notes-01.png)
 
 ### Use case 1: no executor defined by us
 

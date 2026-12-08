@@ -83,7 +83,7 @@ public void createUser(UserDetails user) {
 
 So the user lives in a `HashMap` inside the `InMemoryUserDetailsManager` bean.
 
-![User creation options](diagrams/34_Security_Part2_User_Creation_Notes-01.png)
+![User creation options](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/34_Security_Part2_User_Creation_Notes-01.png)
 
 **How can we control the user creation logic?** Three ways.
 

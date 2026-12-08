@@ -45,7 +45,7 @@ public class OrderDetails {
 }
 ```
 
-![Table layouts](diagrams/28_JPA_Part7_One_to_Many_Notes-01.png)
+![Table layouts](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/28_JPA_Part7_One_to_Many_Notes-01.png)
 
 (Verified: Hibernate creates a join table named `<owner table>_<field name>`, here `user_details_order_details`, with two columns holding the parent id and the child id.)
 
@@ -322,7 +322,7 @@ public class ProductDetails {
 }
 ```
 
-![Join table](diagrams/28_JPA_Part7_One_to_Many_Notes-02.png)
+![Join table](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/28_JPA_Part7_One_to_Many_Notes-02.png)
 
 (Verified: `order_product (order_id, product_id)`.)
 

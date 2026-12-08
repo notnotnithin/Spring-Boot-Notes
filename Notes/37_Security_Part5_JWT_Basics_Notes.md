@@ -27,7 +27,7 @@ Sources: https://drive.google.com/file/d/1Rbi5j7aA0JEt_ctzQLwQCUXFxQ0Y04vZ/view?
 - **Authorization** (checking the user permission before providing access to resources).
 - **SSO (Single Sign On):** authenticate once and access multiple applications.
 
-![JWT flow](diagrams/37_Security_Part5_JWT_Basics_Notes-02.png)
+![JWT flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/37_Security_Part5_JWT_Basics_Notes-02.png)
 
 1. **Login** with username and password to the authentication server.
 2. The server **generates a token and returns it.**
@@ -52,7 +52,7 @@ aaaaaaaaaa.bbbbbbbbbb.cccccccccccc
  header     payload     signature
 ```
 
-![JWT structure](diagrams/37_Security_Part5_JWT_Basics_Notes-01.png)
+![JWT structure](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/37_Security_Part5_JWT_Basics_Notes-01.png)
 
 **Header** (metadata about the token, including the algorithm used):
 

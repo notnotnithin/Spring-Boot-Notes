@@ -53,7 +53,7 @@ Spring Boot **automatically creates and manages the `SPRING_SESSION` table** for
 
 No session exists at this point, only the user exists. The `/login` API is invoked (the browser posts the form with `username`, `password` and the `_csrf` hidden field).
 
-![Form login flow](diagrams/35_Security_Part3_Form_Based_Authentication_Notes-01.png)
+![Form login flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/35_Security_Part3_Form_Based_Authentication_Notes-01.png)
 
 Within the **Security Filter Chain** the flow is (numbering follows the architecture in [33](33_Security_Part1_Setup_and_Architecture_Notes.md)):
 

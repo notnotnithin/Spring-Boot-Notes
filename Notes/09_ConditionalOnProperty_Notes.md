@@ -52,7 +52,7 @@ Output: both beans are initialised, both flags print `false`. **Every `@Componen
 
 **Solution: `@ConditionalOnProperty`.**
 
-![Conditional](diagrams/09_ConditionalOnProperty_Notes-01.png)
+![Conditional](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/09_ConditionalOnProperty_Notes-01.png)
 
 ## 3. Usage
 

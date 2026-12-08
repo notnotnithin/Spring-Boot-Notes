@@ -33,7 +33,7 @@ Source: https://drive.google.com/file/d/1R4N4COx9zqW733io4mL5NSZtlQGOvLJo/view?u
 
 Real applications are split into layers so each part has one job.
 
-![Layered architecture](diagrams/02_Setup_and_Layered_Architecture_Notes-01.png)
+![Layered architecture](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/02_Setup_and_Layered_Architecture_Notes-01.png)
 
 | Layer | Job |
 |---|---|

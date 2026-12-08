@@ -194,7 +194,7 @@ Native SQL queries support dynamic query building, but they are **database depen
 
 ### The hierarchy of objects
 
-![Criteria objects](diagrams/30_JPA_Part9_Native_and_Criteria_API_Notes-01.png)
+![Criteria objects](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/30_JPA_Part9_Native_and_Criteria_API_Notes-01.png)
 
 | Object | Role |
 |---|---|

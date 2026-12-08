@@ -39,7 +39,7 @@ It has different **grant types:**
 
 Before implementing user **authentication** with OAuth, let us understand the difference between OAuth and OIDC.
 
-![OAuth vs OIDC](diagrams/39_Security_Part7_OAuth_and_OIDC_Notes-01.png)
+![OAuth vs OIDC](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/39_Security_Part7_OAuth_and_OIDC_Notes-01.png)
 
 | # | Title | OAuth 2.0 | OIDC |
 |---|---|---|---|

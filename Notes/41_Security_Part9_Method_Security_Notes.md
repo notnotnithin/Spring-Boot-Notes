@@ -249,7 +249,7 @@ So both only look into the user's **set of `GrantedAuthority` strings;** a role 
 
 **Because of interceptors.** The **`@PreAuthorize`** annotation is intercepted by **`AuthorizationManagerBeforeMethodInterceptor`** (it is AOP, see [11 AOP](11_AOP_Notes.md); what interceptors are and how they differ from filters is in [17](17_Custom_Interceptors_Notes.md) and [18](18_Filters_vs_Interceptors_Notes.md)).
 
-![Method security flow](diagrams/41_Security_Part9_Method_Security_Notes-01.png)
+![Method security flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/41_Security_Part9_Method_Security_Notes-01.png)
 
 The string inside is an expression in **SpEL (Spring Expression Language).** The Spring framework has the `SpelExpressionParser` class which helps in parsing and compiling these strings; the expression is evaluated against the current `Authentication` (and the method arguments) and must give `true`:
 

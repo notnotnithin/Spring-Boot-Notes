@@ -183,7 +183,7 @@ private <S, U extends T> Root<U> applySpecificationToCriteria(@Nullable Specific
 
 ## 4. Composing specifications
 
-![Composition](diagrams/31_JPA_Part10_Specification_API_Notes-01.png)
+![Composition](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/31_JPA_Part10_Specification_API_Notes-01.png)
 
 ```java
 public class UserSpecification {
