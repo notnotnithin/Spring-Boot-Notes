@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Method security: @PreAuthorize and @PostAuthorize</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1508px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1508px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Method security: @PreAuthorize and @PostAuthorize</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1508 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d41-01-title d41-01-desc">
+        <title id="d41-01-title">Method security: @PreAuthorize and @PostAuthorize</title>
+        <desc id="d41-01-desc">@PreAuthorize is evaluated before the method runs and @PostAuthorize after it, with access to the return value; a false result throws AccessDeniedException (403).</desc>
+        <defs>
+          <marker id="d41-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d41-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 212 195 L 260 195" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d41-01-arrow)"/>
+<path d="M 612 195 L 692 195" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d41-01-arrow)"/>
+<path d="M 436 160 L 436 76 A 8 8 0 0 1 444 68 L 1276 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d41-01-arrow)"/>
+<path d="M 804 195 L 852 195" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d41-01-arrow)"/>
+<path d="M 1196 195 L 1296 195" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d41-01-arrow)"/>
+<path d="M 1024 160 L 1024 152 A 8 8 0 0 1 1032 144 L 1364 144 A 8 8 0 0 0 1372 136 L 1372 96" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d41-01-arrow)"/>
+<rect x="634" y="177" width="36" height="12" rx="2" fill="#2d3142"/>
+<text x="652" y="186" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">TRUE</text>
+<rect x="836" y="50" width="40" height="12" rx="2" fill="#2d3142"/>
+<text x="856" y="59" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">FALSE</text>
+<rect x="1228" y="177" width="36" height="12" rx="2" fill="#2d3142"/>
+<text x="1246" y="186" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">TRUE</text>
+<rect x="1380" y="114" width="40" height="12" rx="2" fill="#2d3142"/>
+<text x="1400" y="123" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">FALSE</text>
+<rect x="40" y="168" width="172" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="126" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Request reaches the</text>
+<text x="126" y="207.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">controller method</text>
+<rect x="260" y="160" width="352" height="68" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="436" y="184.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AuthorizationManagerBeforeMethodInterceptor:</text>
+<text x="436" y="198.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">evaluates @PreAuthorize (SpEL) BEFORE the</text>
+<text x="436" y="211.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">method</text>
+<rect x="692" y="172" width="112" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="748" y="199.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">method runs</text>
+<rect x="852" y="160" width="344" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1024" y="184.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AuthorizationManagerAfterMethodInterceptor:</text>
+<text x="1024" y="198.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">evaluates @PostAuthorize AFTER, can use</text>
+<text x="1024" y="211.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">returnObject</text>
+<rect x="1276" y="40" width="192" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1372" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AccessDeniedException:</text>
+<text x="1372" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">403</text>
+<rect x="1296" y="172" width="156" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1374" y="199.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">response returned</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

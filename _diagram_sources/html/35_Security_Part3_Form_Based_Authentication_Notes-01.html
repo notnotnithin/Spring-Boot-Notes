@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form login: authenticate once, then ride the session</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1664px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1664px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Spring Boot notes</p>
+    <h1>Form login: authenticate once, then ride the session</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1664 592" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d35-01-title d35-01-desc">
+        <title id="d35-01-title">Form login: authenticate once, then ride the session</title>
+        <desc id="d35-01-desc">The login form posts credentials to UsernamePasswordAuthenticationFilter, the provider checks them, the SecurityContext is saved in a new HttpSession, and later requests restore it from the JSESSIONID cookie.</desc>
+        <defs>
+          <marker id="d35-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d35-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<line x1="1480" y1="96" x2="1480" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="1216" y1="96" x2="1216" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="936" y1="96" x2="936" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="700" y1="96" x2="700" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="368" y1="96" x2="368" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="96" y1="96" x2="96" y2="560" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M 96 128 L 366 128" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d35-01-arrow)"/>
+<path d="M 368 168 L 698 168" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d35-01-arrow)"/>
+<path d="M 700 208 L 934 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d35-01-arrow)"/>
+<path d="M 936 248 L 1214 248" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d35-01-arrow)"/>
+<path d="M 1216 288 L 938 288" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d35-01-arrow)"/>
+<path d="M 936 328 L 702 328" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d35-01-arrow)"/>
+<path d="M 700 368 L 370 368" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d35-01-arrow)"/>
+<path d="M 368 408 L 1478 408" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#d35-01-arrow-accent)"/>
+<path d="M 368 448 L 98 448" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d35-01-arrow)"/>
+<path d="M 96 488 L 1478 488" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d35-01-arrow)"/>
+<path d="M 1480 528 L 98 528" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d35-01-arrow)"/>
+<rect x="116" y="110" width="232" height="12" rx="2" fill="#2d3142"/>
+<text x="232" y="119" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">POST /login (username, password, _csrf)</text>
+<rect x="386" y="150" width="296" height="12" rx="2" fill="#2d3142"/>
+<text x="534" y="159" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">unauthenticated UsernamePasswordAuthenticationToken</text>
+<rect x="720" y="190" width="196" height="12" rx="2" fill="#2d3142"/>
+<text x="818" y="199" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">supports() = true, authenticate()</text>
+<rect x="956" y="230" width="240" height="12" rx="2" fill="#2d3142"/>
+<text x="1076" y="239" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">loadUserByUsername, matches(raw, encoded)</text>
+<rect x="994" y="270" width="164" height="12" rx="2" fill="#2d3142"/>
+<text x="1076" y="279" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">UserDetails and password ok</text>
+<rect x="742" y="310" width="152" height="12" rx="2" fill="#2d3142"/>
+<text x="818" y="319" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">FULLY AUTHENTICATED TOKEN</text>
+<rect x="492" y="350" width="84" height="12" rx="2" fill="#2d3142"/>
+<text x="534" y="359" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">AUTHENTICATED</text>
+<rect x="414" y="390" width="240" height="12" rx="2" fill="#2d3142"/>
+<text x="534" y="399" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">save SecurityContext in a NEW HttpSession</text>
+<rect x="126" y="430" width="212" height="12" rx="2" fill="#2d3142"/>
+<text x="232" y="439" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">302 redirect + Set-Cookie JSESSIONID</text>
+<rect x="148" y="470" width="168" height="12" rx="2" fill="#2d3142"/>
+<text x="232" y="479" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NEXT REQUEST WITH JSESSIONID</text>
+<rect x="598" y="510" width="380" height="12" rx="2" fill="#2d3142"/>
+<text x="788" y="519" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SecurityContext restored, request continues to AuthorizationFilter</text>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#2d3142"/>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="96" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Browser</text>
+<rect x="224" y="40" width="288" height="56" rx="6" fill="#2d3142"/>
+<rect x="224" y="40" width="288" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="368" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">UsernamePasswordAuthenticationFilter</text>
+<rect x="612" y="40" width="180" height="56" rx="6" fill="#2d3142"/>
+<rect x="612" y="40" width="180" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="700" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AuthenticationManager</text>
+<text x="700" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">ProviderManager</text>
+<rect x="832" y="40" width="208" height="56" rx="6" fill="#2d3142"/>
+<rect x="832" y="40" width="208" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="936" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DaoAuthenticationProvider</text>
+<rect x="1132" y="40" width="172" height="56" rx="6" fill="#2d3142"/>
+<rect x="1132" y="40" width="172" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1216" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">UserDetailsService +</text>
+<text x="1216" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">PasswordEncoder</text>
+<rect x="1336" y="40" width="288" height="56" rx="6" fill="#2d3142"/>
+<rect x="1336" y="40" width="288" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="1480" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HttpSessionSecurityContextRepository</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

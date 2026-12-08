@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean scopes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1084px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1084px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Bean scopes</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1084 288" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d07-01-title d07-01-desc">
+        <title id="d07-01-title">Bean scopes</title>
+        <desc id="d07-01-desc">A bean is a singleton by default, or prototype, request, session or application scoped.</desc>
+        <defs>
+          <marker id="d07-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d07-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 509.333 88 L 509.333 96 A 8 8 0 0 1 501.333 104 L 138 104 A 8 8 0 0 0 130 112 L 130 188" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d07-01-arrow)"/>
+<path d="M 526.667 88 L 526.667 108 A 8 8 0 0 1 518.667 116 L 348 116 A 8 8 0 0 0 340 124 L 340 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d07-01-arrow)"/>
+<path d="M 544 88 L 544 188" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d07-01-arrow)"/>
+<path d="M 561.333 88 L 561.333 108 A 8 8 0 0 0 569.333 116 L 732 116 A 8 8 0 0 1 740 124 L 740 188" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d07-01-arrow)"/>
+<path d="M 578.667 88 L 578.667 96 A 8 8 0 0 0 586.667 104 L 940 104 A 8 8 0 0 1 948 112 L 948 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d07-01-arrow)"/>
+<rect x="492" y="40" width="104" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="544" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Bean scope</text>
+<rect x="40" y="188" width="180" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="130" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">singleton (default):</text>
+<text x="130" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">1 per IoC container, eager</text>
+<rect x="248" y="180" width="184" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="340" y="204.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">prototype:</text>
+<text x="340" y="218.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">new object every time it is</text>
+<text x="340" y="231.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">requested, lazy</text>
+<rect x="460" y="188" width="168" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="544" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">request:</text>
+<text x="544" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">1 per HTTP request, lazy</text>
+<rect x="656" y="188" width="168" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="740" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">session:</text>
+<text x="740" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">1 per HTTP session, lazy</text>
+<rect x="852" y="180" width="192" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="948" y="204.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">application:</text>
+<text x="948" y="218.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">1 per ServletContext, shared</text>
+<text x="948" y="231.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">by several IoC containers</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

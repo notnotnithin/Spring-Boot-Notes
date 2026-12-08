@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combining Specifications</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 984px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 984px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Combining Specifications</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 984 368" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d31-01-title d31-01-desc">
+        <title id="d31-01-title">Combining Specifications</title>
+        <desc id="d31-01-desc">Small Specifications are chained with where and and into one, and repository.findAll(spec) builds the criteria query and runs it.</desc>
+        <defs>
+          <marker id="d31-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d31-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 108 96 L 108 104 A 8 8 0 0 0 116 112 L 348 112 A 8 8 0 0 1 356 120 L 356 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d31-01-arrow)"/>
+<path d="M 496 96 L 496 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d31-01-arrow)"/>
+<path d="M 880 96 L 880 104 A 8 8 0 0 1 872 112 L 644 112 A 8 8 0 0 0 636 120 L 636 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d31-01-arrow)"/>
+<path d="M 497 212 L 497 260" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d31-01-arrow)"/>
+<rect x="40" y="40" width="136" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="108" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Specification</text>
+<text x="108" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">equalsPhone(phone)</text>
+<rect x="432" y="40" width="128" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="496" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Specification</text>
+<text x="496" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">likeName(name)</text>
+<rect x="816" y="40" width="128" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="880" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Specification</text>
+<text x="880" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">joinAddress()</text>
+<rect x="216" y="164" width="560" height="48" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="496" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Specification.where(joinAddress()).and(equalsPhone(..)).and(likeName(..))</text>
+<rect x="348" y="260" width="300" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="498" y="284.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">repository.findAll(spec):</text>
+<text x="498" y="298.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">JpaSpecificationExecutor builds CriteriaBuilder,</text>
+<text x="498" y="311.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">CriteriaQuery, Root, runs the query</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

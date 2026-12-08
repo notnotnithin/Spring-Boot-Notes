@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP status code classes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1060px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1060px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>HTTP status code classes</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1060 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d20-01-title d20-01-desc">
+        <title id="d20-01-title">HTTP status code classes</title>
+        <desc id="d20-01-desc">An HTTP response is a status code, optional headers and a body; status codes fall into five classes from 1xx informational to 5xx server error.</desc>
+        <defs>
+          <marker id="d20-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d20-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 456 112 L 456 120 A 8 8 0 0 1 448 128 L 134 128 A 8 8 0 0 0 126 136 L 126 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d20-01-arrow)"/>
+<path d="M 488 112 L 488 132 A 8 8 0 0 1 480 140 L 326 140 A 8 8 0 0 0 318 148 L 318 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d20-01-arrow)"/>
+<path d="M 520 112 L 520 204" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d20-01-arrow)"/>
+<path d="M 552 112 L 552 132 A 8 8 0 0 0 560 140 L 714 140 A 8 8 0 0 1 722 148 L 722 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d20-01-arrow)"/>
+<path d="M 584 112 L 584 120 A 8 8 0 0 0 592 128 L 916 128 A 8 8 0 0 1 924 136 L 924 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d20-01-arrow)"/>
+<rect x="424" y="40" width="192" height="72" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="520" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HTTP response = Status</text>
+<text x="520" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">code + Headers</text>
+<text x="520" y="95.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">(optional) + Body</text>
+<rect x="40" y="212" width="172" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="126" y="237.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">1xx Informational:</text>
+<text x="126" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">interim, request progress</text>
+<rect x="240" y="212" width="156" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="318" y="237.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">2xx Success:</text>
+<text x="318" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">received and processed</text>
+<rect x="436" y="204" width="168" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="520" y="228.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">3xx Redirection:</text>
+<text x="520" y="242.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">client must take another</text>
+<text x="520" y="255.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">action</text>
+<rect x="644" y="212" width="156" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="722" y="237.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">4xx Client error:</text>
+<text x="722" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">fix the request</text>
+<rect x="828" y="212" width="192" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="924" y="237.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">5xx Server error:</text>
+<text x="924" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">valid request, server failed</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

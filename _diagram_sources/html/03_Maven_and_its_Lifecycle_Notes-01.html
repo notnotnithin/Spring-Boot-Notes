@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maven build lifecycle phases</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1280px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Maven build lifecycle phases</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d03-01-title d03-01-desc">
+        <title id="d03-01-title">Maven build lifecycle phases</title>
+        <desc id="d03-01-desc">The default lifecycle runs validate, compile, test, package, verify, install and deploy in order, each phase doing one job.</desc>
+        <defs>
+          <marker id="d03-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d03-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 160 64 L 248 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 344 64 L 416 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 512 64 L 584 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 680 64 L 756 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 852 64 L 936 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 1032 64 L 1124 64" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d03-01-arrow)"/>
+<path d="M 112 88 L 112 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 296 88 L 296 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 464 88 L 464 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 631 88 L 631 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 804 88 L 804 120" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 984 88 L 984 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 1171 88 L 1171 128" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<rect x="64" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="112" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">validate</text>
+<rect x="248" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="296" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">compile</text>
+<rect x="416" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="464" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">test</text>
+<rect x="584" y="40" width="96" height="48" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="632" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">package</text>
+<rect x="756" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="804" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">verify</text>
+<rect x="936" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="984" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">install</text>
+<rect x="1124" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1172" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">deploy</text>
+<rect x="40" y="128" width="144" height="52" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="112" y="150.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">project structure is</text>
+<text x="112" y="163.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">correct</text>
+<rect x="232" y="128" width="128" height="52" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="296" y="150.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">compile source to</text>
+<text x="296" y="163.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">target/classes</text>
+<rect x="408" y="128" width="112" height="48" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="464" y="154.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">run unit tests</text>
+<rect x="568" y="128" width="124" height="48" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="630" y="154.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">build jar or war</text>
+<rect x="740" y="120" width="128" height="64" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="804" y="141.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">extra checks:</text>
+<text x="804" y="154.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">integrity, static</text>
+<text x="804" y="167.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">analysis</text>
+<rect x="916" y="128" width="136" height="52" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="984" y="150.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">copy to local repo</text>
+<text x="984" y="163.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">~/.m2</text>
+<rect x="1100" y="128" width="140" height="48" rx="6" fill="#2d3142" stroke="#949eb2" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="1170" y="154.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">copy to remote repo</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

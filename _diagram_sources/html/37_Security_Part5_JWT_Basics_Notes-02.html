@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stateless authentication with a JWT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 920px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 920px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Spring Boot notes</p>
+    <h1>Stateless authentication with a JWT</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 920 368" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d37-02-title d37-02-desc">
+        <title id="d37-02-title">Stateless authentication with a JWT</title>
+        <desc id="d37-02-desc">The client logs in once and receives a JWT, then sends it as a Bearer token; the resource server verifies the signature and expiry without a database lookup or a session.</desc>
+        <defs>
+          <marker id="d37-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d37-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<line x1="508" y1="96" x2="508" y2="336" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="344" y1="96" x2="344" y2="336" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="96" y1="96" x2="96" y2="336" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M 96 128 L 342 128" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d37-02-arrow)"/>
+<path d="M 344 168 L 98 168" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d37-02-arrow)"/>
+<path d="M 96 208 L 506 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d37-02-arrow)"/>
+<path d="M 508 248 L 532 248 A 8 8 0 0 1 540 256 L 540 264 A 8 8 0 0 1 532 272 L 510 272" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#d37-02-arrow-accent)"/>
+<path d="M 508 304 L 98 304" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d37-02-arrow)"/>
+<rect x="116" y="110" width="208" height="12" rx="2" fill="#2d3142"/>
+<text x="220" y="119" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">1. login with username and password</text>
+<rect x="128" y="150" width="184" height="12" rx="2" fill="#2d3142"/>
+<text x="220" y="159" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">2. generates JWT and returns it</text>
+<rect x="184" y="190" width="236" height="12" rx="2" fill="#2d3142"/>
+<text x="302" y="199" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">3. request + Authorization: Bearer token</text>
+<rect x="548" y="254" width="332" height="12" rx="2" fill="#2d3142"/>
+<text x="714" y="263" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">4. verify signature and expiry (no DB lookup, no session)</text>
+<rect x="398" y="286" width="56" height="12" rx="2" fill="#2d3142"/>
+<text x="426" y="295" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESPONSE</text>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#2d3142"/>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="96" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Client</text>
+<rect x="280" y="40" width="132" height="56" rx="6" fill="#2d3142"/>
+<rect x="280" y="40" width="132" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="344" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Authentication</text>
+<text x="344" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">server</text>
+<rect x="440" y="40" width="136" height="56" rx="6" fill="#2d3142"/>
+<rect x="440" y="40" width="136" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="508" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Resource server</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three ways to map @OneToMany</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 956px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 956px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Three ways to map @OneToMany</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 956 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d28-01-title d28-01-desc">
+        <title id="d28-01-title">Three ways to map @OneToMany</title>
+        <desc id="d28-01-desc">A bidirectional mapping puts the FK on the many side, @OneToMany with @JoinColumn puts the FK in the child table, and @OneToMany alone adds an extra join table.</desc>
+        <defs>
+          <marker id="d28-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d28-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<g transform="translate(20 36)">
+<rect x="20" y="4" width="288" height="260" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="32" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Bidirectional: owner is the MANY side</text>
+<rect x="340" y="16" width="292" height="244" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="352" y="33" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">@OneToMany + @JoinColumn: FK in the child table</text>
+<rect x="636" y="16" width="260" height="344" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="648" y="33" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">@OneToMany alone: extra join table</text>
+<path d="M 165 108 L 165 176" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 456 100 L 456 184" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 767 100 L 767 184" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<path d="M 767 240 L 767 292" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
+<rect x="40" y="40" width="248" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="164" y="64.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">user_details:</text>
+<text x="164" y="78.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@OneToMany(mappedBy = userDetails), no</text>
+<text x="164" y="91.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">FK</text>
+<rect x="68" y="176" width="196" height="68" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="166" y="200.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">order_details:</text>
+<text x="166" y="214.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@ManyToOne +</text>
+<text x="166" y="227.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@JoinColumn(user_id_owing_fk)</text>
+<rect x="396" y="52" width="120" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="456" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">user_details</text>
+<rect x="360" y="184" width="192" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="456" y="209.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">order_details</text>
+<text x="456" y="222.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">id, product_name, user_id_fk</text>
+<rect x="708" y="52" width="120" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="768" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">user_details</text>
+<rect x="656" y="184" width="220" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="766" y="209.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">user_details_order_details</text>
+<text x="766" y="222.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user_id, order_details_id</text>
+<rect x="704" y="292" width="128" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="768" y="319.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">order_details</text>
+</g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

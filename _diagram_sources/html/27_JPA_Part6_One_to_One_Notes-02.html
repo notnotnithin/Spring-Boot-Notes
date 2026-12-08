@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cascade types</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1148px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1148px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Cascade types</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1148 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d27-02-title d27-02-desc">
+        <title id="d27-02-title">Cascade types</title>
+        <desc id="d27-02-desc">A cascade type makes an operation on the parent entity apply to the child too: persist, merge, remove, refresh, detach, or all five.</desc>
+        <defs>
+          <marker id="d27-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d27-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 521.143 96 L 521.143 104 A 8 8 0 0 1 513.143 112 L 124 112 A 8 8 0 0 0 116 120 L 116 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<path d="M 542.286 96 L 542.286 116 A 8 8 0 0 1 534.286 124 L 306 124 A 8 8 0 0 0 298 132 L 298 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<path d="M 563.429 96 L 563.429 128 A 8 8 0 0 1 555.429 136 L 494 136 A 8 8 0 0 0 486 144 L 486 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<path d="M 584.571 96 L 584.571 128 A 8 8 0 0 0 592.571 136 L 668 136 A 8 8 0 0 1 676 144 L 676 200" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<path d="M 605.714 96 L 605.714 116 A 8 8 0 0 0 613.714 124 L 858 124 A 8 8 0 0 1 866 132 L 866 200" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<path d="M 626.857 96 L 626.857 104 A 8 8 0 0 0 634.857 112 L 1032 112 A 8 8 0 0 1 1040 120 L 1040 216" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d27-02-arrow)"/>
+<rect x="500" y="40" width="148" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="574" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Operation on the</text>
+<text x="574" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">parent entity</text>
+<rect x="40" y="208" width="152" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="116" y="232.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">PERSIST:</text>
+<text x="116" y="246.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">save also inserts the</text>
+<text x="116" y="259.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">child</text>
+<rect x="216" y="208" width="164" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="298" y="232.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">MERGE:</text>
+<text x="298" y="246.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">update also updates the</text>
+<text x="298" y="259.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">child</text>
+<rect x="404" y="208" width="164" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="486" y="232.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">REMOVE:</text>
+<text x="486" y="246.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">delete also deletes the</text>
+<text x="486" y="259.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">child</text>
+<rect x="592" y="200" width="168" height="80" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="676" y="224.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">REFRESH:</text>
+<text x="676" y="237.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">re-read parent AND child</text>
+<text x="676" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">from DB, bypassing the</text>
+<text x="676" y="263.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">first level cache</text>
+<rect x="784" y="200" width="164" height="80" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="866" y="224.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DETACH:</text>
+<text x="866" y="237.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">detach parent AND child</text>
+<text x="866" y="250.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">from the persistence</text>
+<text x="866" y="263.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">context</text>
+<rect x="972" y="216" width="136" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1040" y="243.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ALL = all five</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>With and without dependency injection</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 700px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 700px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>With and without dependency injection</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 700 516" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d06-01-title d06-01-desc">
+        <title id="d06-01-title">With and without dependency injection</title>
+        <desc id="d06-01-desc">With DI the Spring container injects an Order abstraction into User, so OnlineOrder or OfflineOrder can be supplied; without DI User creates a concrete OnlineOrder itself.</desc>
+        <defs>
+          <marker id="d06-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d06-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<g transform="translate(0 36)">
+<rect x="40" y="4" width="328" height="436" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">With DI: Spring injects an abstraction</text>
+<rect x="424" y="4" width="236" height="228" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="436" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Without DI: User creates Order itself</text>
+<path d="M 205 88 L 205 160" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d06-01-arrow)"/>
+<path d="M 204 208 L 204 260" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d06-01-arrow)"/>
+<path d="M 188 316 L 188 324 A 8 8 0 0 1 180 332 L 124 332 A 8 8 0 0 0 116 340 L 116 372" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d06-01-arrow)"/>
+<path d="M 220 316 L 220 324 A 8 8 0 0 0 228 332 L 280 332 A 8 8 0 0 1 288 340 L 288 372" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d06-01-arrow)"/>
+<path d="M 500 88 L 500 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d06-01-arrow)"/>
+<rect x="213" y="118" width="52" height="12" rx="2" fill="#2d3142"/>
+<text x="239" y="127" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">INJECTS</text>
+<rect x="508" y="116" width="108" height="12" rx="2" fill="#2d3142"/>
+<text x="562" y="125" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">new OnlineOrder()</text>
+<rect x="132" y="40" width="148" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="206" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Spring container</text>
+<rect x="156" y="160" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="204" y="187.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">User</text>
+<rect x="156" y="260" width="96" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="204" y="285.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Order</text>
+<text x="204" y="298.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">interface</text>
+<rect x="60" y="372" width="112" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="116" y="399.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">OnlineOrder</text>
+<rect x="228" y="372" width="120" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="288" y="399.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">OfflineOrder</text>
+<rect x="452" y="40" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="500" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">User</text>
+<rect x="444" y="156" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="500" y="181.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">OnlineOrder</text>
+<text x="500" y="194.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">concrete</text>
+</g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

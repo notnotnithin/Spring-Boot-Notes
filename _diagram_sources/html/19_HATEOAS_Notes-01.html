@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HATEOAS: the links a resource offers next</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 944px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 944px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>HATEOAS: the links a resource offers next</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 944 476" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d19-01-title d19-01-desc">
+        <title id="d19-01-title">HATEOAS: the links a resource offers next</title>
+        <desc id="d19-01-desc">After a user is added, the response links to get, remove or verify the user; verification links to SMS or email start and finish endpoints.</desc>
+        <defs>
+          <marker id="d19-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d19-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 290 96 L 290 104 A 8 8 0 0 1 282 112 L 124 112 A 8 8 0 0 0 116 120 L 116 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 328 96 L 328 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 366 96 L 366 104 A 8 8 0 0 0 374 112 L 664 112 A 8 8 0 0 1 672 120 L 672 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 653.333 212 L 653.333 220 A 8 8 0 0 1 645.333 228 L 548 228 A 8 8 0 0 0 540 236 L 540 268" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 690.667 212 L 690.667 220 A 8 8 0 0 0 698.667 228 L 786 228 A 8 8 0 0 1 794 236 L 794 268" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 540 324 L 540 380" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<path d="M 794 324 L 794 380" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d19-01-arrow)"/>
+<rect x="252" y="40" width="152" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="328" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">POST /adduser:</text>
+<text x="328" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Unverified User Added</text>
+<rect x="56" y="164" width="120" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="116" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">GET /getuser</text>
+<rect x="232" y="164" width="164" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="314" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DELETE /removeuser</text>
+<rect x="616" y="164" width="112" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="672" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">VERIFY User</text>
+<rect x="440" y="268" width="200" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="540" y="293.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">POST /sms-verify-start:</text>
+<text x="540" y="306.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">SMS-VERIFY STARTED</text>
+<rect x="688" y="268" width="212" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="794" y="293.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">POST /email-verify-start:</text>
+<text x="794" y="306.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">EMAIL-VERIFY STARTED</text>
+<rect x="436" y="380" width="208" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="540" y="405.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">POST /sms-verify-finish:</text>
+<text x="540" y="418.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">SMS-VERIFY FINISHED</text>
+<rect x="684" y="380" width="220" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="794" y="405.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">POST /email-verify-finish:</text>
+<text x="794" y="418.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">EMAIL-VERIFY FINISHED</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

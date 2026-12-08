@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Spring resolves an exception</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1156px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1156px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>How Spring resolves an exception</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1156 848" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d21-02-title d21-02-desc">
+        <title id="d21-02-title">How Spring resolves an exception</title>
+        <desc id="d21-02-desc">The resolvers are tried in order: an @ExceptionHandler, then a @ResponseStatus annotation, then Spring MVC&#x27;s own exceptions, and finally the default error JSON from DefaultErrorAttributes.</desc>
+        <defs>
+          <marker id="d21-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d21-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 306 96 L 306 140" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 572 212 L 620 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 306 284 L 306 340" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 560 412 L 628 412" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 308 484 L 308 540" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 560 598 L 632 598" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 308 656 L 308 712" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 836 412 L 848 412 A 8 8 0 0 1 856 420 L 856 498 A 8 8 0 0 0 864 506 L 888 506" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<path d="M 732 576 L 732 532 A 8 8 0 0 1 740 524 L 994 524 A 8 8 0 0 1 1002 532 L 1002 548" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-02-arrow)"/>
+<rect x="582" y="194" width="28" height="12" rx="2" fill="#2d3142"/>
+<text x="596" y="203" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">YES</text>
+<rect x="314" y="306" width="24" height="12" rx="2" fill="#2d3142"/>
+<text x="326" y="315" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NO</text>
+<rect x="580" y="394" width="28" height="12" rx="2" fill="#2d3142"/>
+<text x="594" y="403" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">YES</text>
+<rect x="316" y="506" width="24" height="12" rx="2" fill="#2d3142"/>
+<text x="328" y="515" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NO</text>
+<rect x="582" y="580" width="28" height="12" rx="2" fill="#2d3142"/>
+<text x="596" y="589" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">YES</text>
+<rect x="316" y="678" width="24" height="12" rx="2" fill="#2d3142"/>
+<text x="328" y="687" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NO</text>
+<rect x="216" y="40" width="184" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="308" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DispatcherServlet: an</text>
+<text x="308" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">exception is thrown</text>
+<polygon points="306,140 572,212 306,284 40,212" fill="#2d3142" stroke="none"/>
+<polygon points="306,140 572,212 306,284 40,212" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="306" y="196.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ExceptionHandlerExceptionResolver:</text>
+<text x="306" y="209.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">is there an @ExceptionHandler</text>
+<text x="306" y="222.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">(controller, then</text>
+<text x="306" y="235.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@ControllerAdvice)?</text>
+<rect x="620" y="184" width="220" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="730" y="209.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">use your response:</text>
+<text x="730" y="222.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">ResponseEntity / body / sendError</text>
+<polygon points="308,340 560,412 308,484 56,412" fill="#2d3142" stroke="none"/>
+<polygon points="308,340 560,412 308,484 56,412" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="308" y="396.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ResponseStatusExceptionResolver:</text>
+<text x="308" y="409.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">exception annotated with</text>
+<text x="308" y="422.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@ResponseStatus (or</text>
+<text x="308" y="435.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">ResponseStatusException)?</text>
+<rect x="628" y="384" width="208" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="732" y="407.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">status (and reason) from</text>
+<text x="732" y="423.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">the annotation</text>
+<polygon points="308,540 560,598 308,656 56,598" fill="#2d3142" stroke="none"/>
+<polygon points="308,540 560,598 308,656 56,598" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="308" y="588.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DefaultHandlerExceptionResolver:</text>
+<text x="308" y="602.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">a Spring MVC exception (method not</text>
+<text x="308" y="615.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">allowed, bad parameter ...)?</text>
+<rect x="632" y="576" width="200" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="732" y="603.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">the matching 4xx status</text>
+<rect x="888" y="464" width="228" height="84" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1002" y="488.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">body is the default error</text>
+<text x="1002" y="504.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JSON</text>
+<text x="1002" y="518.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">message only if</text>
+<text x="1002" y="531.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">server.error.include-message=always</text>
+<rect x="204" y="712" width="208" height="96" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="308" y="736.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DefaultErrorAttributes +</text>
+<text x="308" y="752.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">/error:</text>
+<text x="308" y="765.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">default JSON timestamp, status,</text>
+<text x="308" y="778.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">error, path (500 for unknown</text>
+<text x="308" y="791.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">exceptions)</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

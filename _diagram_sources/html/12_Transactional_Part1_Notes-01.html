@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How @Transactional wraps a method call</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 728px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 728px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Spring Boot notes</p>
+    <h1>How @Transactional wraps a method call</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 728 532" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d12-01-title d12-01-desc">
+        <title id="d12-01-title">How @Transactional wraps a method call</title>
+        <desc id="d12-01-desc">The proxy begins a transaction, invokes the real method, commits if it returns normally and rolls back if it throws.</desc>
+        <defs>
+          <marker id="d12-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d12-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<line x1="632" y1="108" x2="632" y2="500" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="460" y1="108" x2="460" y2="500" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="264" y1="108" x2="264" y2="500" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="96" y1="108" x2="96" y2="500" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<rect x="240" y="240" width="416" height="212" rx="4" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.28)" stroke-width="1"/>
+<path d="M 240 256 L 276 256 L 282 250 L 282 240" fill="none" stroke="rgba(245,245,245,0.28)" stroke-width="1"/>
+<line x1="240" y1="352" x2="656" y2="352" stroke="rgba(245,245,245,0.28)" stroke-width="1" stroke-dasharray="4,3"/>
+<path d="M 96 140 L 262 140" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d12-01-arrow)"/>
+<path d="M 264 180 L 458 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d12-01-arrow)"/>
+<path d="M 264 220 L 630 220" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d12-01-arrow)"/>
+<path d="M 632 280 L 266 280" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d12-01-arrow)"/>
+<path d="M 264 320 L 458 320" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#d12-01-arrow-accent)"/>
+<path d="M 632 388 L 266 388" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d12-01-arrow)"/>
+<path d="M 264 428 L 458 428" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d12-01-arrow)"/>
+<path d="M 264 468 L 98 468" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d12-01-arrow)"/>
+<rect x="140" y="122" width="80" height="12" rx="2" fill="#2d3142"/>
+<text x="180" y="131" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">updateUser()</text>
+<rect x="308" y="162" width="108" height="12" rx="2" fill="#2d3142"/>
+<text x="362" y="171" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">BEGIN TRANSACTION</text>
+<rect x="340" y="202" width="44" height="12" rx="2" fill="#2d3142"/>
+<text x="362" y="211" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">INVOKE</text>
+<rect x="520" y="262" width="52" height="12" rx="2" fill="#2d3142"/>
+<text x="546" y="271" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RETURNS</text>
+<rect x="340" y="302" width="44" height="12" rx="2" fill="#2d3142"/>
+<text x="362" y="311" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">COMMIT</text>
+<rect x="524" y="370" width="44" height="12" rx="2" fill="#2d3142"/>
+<text x="546" y="379" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">THROWS</text>
+<rect x="334" y="410" width="56" height="12" rx="2" fill="#2d3142"/>
+<text x="362" y="419" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ROLLBACK</text>
+<rect x="120" y="450" width="120" height="12" rx="2" fill="#2d3142"/>
+<text x="180" y="459" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESULT OR EXCEPTION</text>
+<rect x="40" y="40" width="112" height="68" rx="6" fill="#2d3142"/>
+<rect x="40" y="40" width="112" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="96" y="77.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Caller</text>
+<rect x="184" y="40" width="160" height="68" rx="6" fill="#2d3142"/>
+<rect x="184" y="40" width="160" height="68" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="264" y="64.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Proxy</text>
+<text x="264" y="78.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">TransactionInterceptor,</text>
+<text x="264" y="91.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Around advice</text>
+<rect x="376" y="40" width="168" height="68" rx="6" fill="#2d3142"/>
+<rect x="376" y="40" width="168" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="460" y="77.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Transaction manager</text>
+<rect x="576" y="40" width="112" height="68" rx="6" fill="#2d3142"/>
+<rect x="576" y="40" width="112" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="632" y="71.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Real method</text>
+<text x="632" y="84.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">updateUser()</text>
+<text x="248" y="251" fill="#f5f5f5" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em">ALT</text>
+<text x="290" y="251" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace">[all success]</text>
+<text x="248" y="365" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace">[exception]</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

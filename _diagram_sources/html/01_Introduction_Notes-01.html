@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plain servlet request through Tomcat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 868px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 868px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Spring Boot notes</p>
+    <h1>Plain servlet request through Tomcat</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 868 404" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d01-01-title d01-01-desc">
+        <title id="d01-01-title">Plain servlet request through Tomcat</title>
+        <desc id="d01-01-desc">Tomcat looks up the servlet for the URL in web.xml, calls its doGet method and returns the response to the client.</desc>
+        <defs>
+          <marker id="d01-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d01-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<line x1="772" y1="108" x2="772" y2="372" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="608" y1="108" x2="608" y2="372" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="384" y1="108" x2="384" y2="372" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="96" y1="108" x2="96" y2="372" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M 96 140 L 382 140" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d01-01-arrow)"/>
+<path d="M 384 180 L 606 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d01-01-arrow)"/>
+<path d="M 608 220 L 386 220" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d01-01-arrow)"/>
+<path d="M 384 260 L 770 260" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#d01-01-arrow-accent)"/>
+<path d="M 772 300 L 386 300" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d01-01-arrow)"/>
+<path d="M 384 340 L 98 340" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d01-01-arrow)"/>
+<rect x="116" y="122" width="248" height="12" rx="2" fill="#2d3142"/>
+<text x="240" y="131" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HTTP request /demoservletone/firstendpoint</text>
+<rect x="404" y="162" width="184" height="12" rx="2" fill="#2d3142"/>
+<text x="496" y="171" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">WHICH SERVLET HANDLES THIS URL?</text>
+<rect x="456" y="202" width="80" height="12" rx="2" fill="#2d3142"/>
+<text x="496" y="211" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">DemoServlet1</text>
+<rect x="422" y="242" width="148" height="12" rx="2" fill="#2d3142"/>
+<text x="496" y="251" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">doGet(request, response)</text>
+<rect x="662" y="282" width="56" height="12" rx="2" fill="#2d3142"/>
+<text x="690" y="291" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESPONSE</text>
+<rect x="198" y="322" width="84" height="12" rx="2" fill="#2d3142"/>
+<text x="240" y="331" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HTTP RESPONSE</text>
+<rect x="40" y="40" width="112" height="68" rx="6" fill="#2d3142"/>
+<rect x="40" y="40" width="112" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="96" y="77.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Client</text>
+<rect x="324" y="40" width="124" height="68" rx="6" fill="#2d3142"/>
+<rect x="324" y="40" width="124" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="384" y="71.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Tomcat</text>
+<text x="384" y="84.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Servlet Container</text>
+<rect x="532" y="40" width="152" height="68" rx="6" fill="#2d3142"/>
+<rect x="532" y="40" width="152" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="608" y="64.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">web.xml</text>
+<text x="608" y="78.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">url-pattern to servlet</text>
+<text x="608" y="91.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">mapping</text>
+<rect x="716" y="40" width="112" height="68" rx="6" fill="#2d3142"/>
+<rect x="716" y="40" width="112" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="772" y="71.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Servlet</text>
+<text x="772" y="84.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">DemoServlet1</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

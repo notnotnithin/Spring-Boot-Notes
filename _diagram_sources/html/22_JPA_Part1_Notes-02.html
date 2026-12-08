@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plain JDBC versus JdbcTemplate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1384px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1384px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Plain JDBC versus JdbcTemplate</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1384 368" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d22-02-title d22-02-desc">
+        <title id="d22-02-title">Plain JDBC versus JdbcTemplate</title>
+        <desc id="d22-02-desc">With plain JDBC you load the driver, open the connection, run the statement, catch SQLException and close everything; with JdbcTemplate you write only the SQL and the row mapping.</desc>
+        <defs>
+          <marker id="d22-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d22-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<g transform="translate(20 36)">
+<rect x="64" y="4" width="1260" height="128" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="76" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Plain JDBC: you write all of this</text>
+<rect x="20" y="148" width="764" height="144" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="32" y="165" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">JdbcTemplate: you write only the SQL and the row mapping</text>
+<path d="M 196 76 L 296 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<path d="M 436 76 L 556 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<path d="M 692 76 L 812 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<path d="M 940 76 L 988 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<path d="M 1108 76 L 1156 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<path d="M 240 228 L 484 228" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d22-02-arrow)"/>
+<rect x="84" y="48" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="140" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">load driver</text>
+<text x="140" y="87.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">class</text>
+<rect x="296" y="52" width="140" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="366" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">open connection</text>
+<rect x="556" y="40" width="136" height="72" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="624" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">create</text>
+<text x="624" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">statement, set</text>
+<text x="624" y="95.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">parameters</text>
+<rect x="812" y="48" width="128" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="876" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">execute, read</text>
+<text x="876" y="87.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ResultSet</text>
+<rect x="988" y="48" width="120" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1048" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">catch</text>
+<text x="1048" y="87.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">SQLException</text>
+<rect x="1156" y="40" width="148" height="72" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1230" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">close ResultSet,</text>
+<text x="1230" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Statement,</text>
+<text x="1230" y="95.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Connection</text>
+<rect x="40" y="200" width="200" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="140" y="223.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">jdbcTemplate.query(sql,</text>
+<text x="140" y="239.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">rowMapper)</text>
+<rect x="484" y="184" width="280" height="88" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="624" y="207.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">driver loading, connection from</text>
+<text x="624" y="223.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HikariCP pool, exceptions</text>
+<text x="624" y="239.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">translated, resources closed: done</text>
+<text x="624" y="255.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">by Spring</text>
+</g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

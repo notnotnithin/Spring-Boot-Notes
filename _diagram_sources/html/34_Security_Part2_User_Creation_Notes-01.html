@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where users come from</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 944px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 944px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Where users come from</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 944 516" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d34-01-title d34-01-desc">
+        <title id="d34-01-title">Where users come from</title>
+        <desc id="d34-01-desc">Adding the security starter creates a default user with a random password in an InMemoryUserDetailsManager; you can replace it through properties, your own in-memory bean, or users stored in the database.</desc>
+        <defs>
+          <marker id="d34-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d34-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 471 96 L 471 144" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d34-01-arrow)"/>
+<path d="M 471 212 L 471 260" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d34-01-arrow)"/>
+<path d="M 399 328 L 399 336 A 8 8 0 0 1 391 344 L 172 344 A 8 8 0 0 0 164 352 L 164 396" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d34-01-arrow)"/>
+<path d="M 470 328 L 470 404" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d34-01-arrow)"/>
+<path d="M 541 328 L 541 336 A 8 8 0 0 0 549 344 L 770 344 A 8 8 0 0 1 778 352 L 778 404" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d34-01-arrow)"/>
+<rect x="352" y="40" width="236" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="470" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Add</text>
+<text x="470" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">spring-boot-starter-security</text>
+<rect x="360" y="144" width="224" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="472" y="168.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">SecurityProperties.User</text>
+<text x="472" y="182.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">name = user, random UUID password,</text>
+<text x="472" y="195.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">printed in the log</text>
+<rect x="328" y="260" width="284" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="470" y="284.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">UserDetailsServiceAutoConfiguration</text>
+<text x="470" y="298.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">creates an InMemoryUserDetailsManager</text>
+<text x="470" y="311.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">bean from it</text>
+<rect x="40" y="396" width="248" height="80" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="164" y="420.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Option 1:</text>
+<text x="164" y="433.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">spring.security.user.name / password /</text>
+<text x="164" y="446.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">roles in application.properties (dev</text>
+<text x="164" y="459.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">only)</text>
+<rect x="356" y="404" width="228" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="470" y="428.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Option 2:</text>
+<text x="470" y="442.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">your own InMemoryUserDetailsManager</text>
+<text x="470" y="455.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">bean (dev only)</text>
+<rect x="652" y="404" width="252" height="68" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="778" y="428.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Option 3: users in the DB</text>
+<text x="778" y="442.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">UserDetails entity + UserDetailsService</text>
+<text x="778" y="455.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">+ PasswordEncoder (production)</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

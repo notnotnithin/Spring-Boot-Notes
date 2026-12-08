@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JWT implementation: generate, validate, refresh</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1372px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1372px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>JWT implementation: generate, validate, refresh</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1372 488" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d38-01-title d38-01-desc">
+        <title id="d38-01-title">JWT implementation: generate, validate, refresh</title>
+        <desc id="d38-01-desc">POST /generate-token authenticates the user and returns an access token and a refresh cookie; every other request is validated by JwtValidationFilter; POST /refresh-token issues a new short lived access token.</desc>
+        <defs>
+          <marker id="d38-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d38-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<g transform="translate(20 36)">
+<rect x="20" y="4" width="1292" height="124" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="32" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Token generation: POST /generate-token</text>
+<rect x="24" y="144" width="1288" height="124" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="36" y="161" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Token validation: every other request</text>
+<rect x="24" y="284" width="992" height="128" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="36" y="301" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Refresh: POST /refresh-token</text>
+<path d="M 240 76 L 520 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 660 76 L 792 76" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 1004 75 L 1100 75" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 240 215 L 488 215" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 688 215 L 756 215" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 1040 216 L 1096 216" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 240 356 L 492 356" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<path d="M 684 356 L 804 356" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d38-01-arrow)"/>
+<rect x="276" y="58" width="208" height="12" rx="2" fill="#2d3142"/>
+<text x="380" y="67" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">UsernamePasswordAuthenticationToken</text>
+<rect x="276" y="197" width="176" height="12" rx="2" fill="#2d3142"/>
+<text x="364" y="206" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">JwtAuthenticationToken(token)</text>
+<rect x="40" y="52" width="200" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="140" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JWTAuthenticationFilter</text>
+<rect x="520" y="52" width="140" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="590" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ProviderManager</text>
+<rect x="792" y="52" width="212" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="898" y="79.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DaoAuthenticationProvider</text>
+<rect x="1100" y="40" width="192" height="68" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="1196" y="64.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JWTUtil.generateToken:</text>
+<text x="1196" y="78.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Authorization: Bearer ...,</text>
+<text x="1196" y="91.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">refreshToken HttpOnly cookie</text>
+<rect x="44" y="188" width="196" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="142" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JwtValidationFilter:</text>
+<text x="142" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">reads Authorization header</text>
+<rect x="488" y="180" width="200" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="588" y="204.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ProviderManager:</text>
+<text x="588" y="218.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">only JWTAuthenticationProvider</text>
+<text x="588" y="231.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">supports it</text>
+<rect x="756" y="188" width="284" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="898" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JWTUtil.validateAndExtractUsername,</text>
+<text x="898" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">load user</text>
+<rect x="1096" y="188" width="196" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1194" y="213.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">SecurityContext,</text>
+<text x="1194" y="226.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">then AuthorizationFilter</text>
+<rect x="44" y="328" width="196" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="142" y="353.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JWTRefreshFilter:</text>
+<text x="142" y="366.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">reads refreshToken cookie</text>
+<rect x="492" y="332" width="192" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="588" y="359.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">validate refresh token</text>
+<rect x="804" y="320" width="192" height="72" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="900" y="345.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">new short lived access</text>
+<text x="900" y="361.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">token</text>
+<text x="900" y="374.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">in Authorization header</text>
+</g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

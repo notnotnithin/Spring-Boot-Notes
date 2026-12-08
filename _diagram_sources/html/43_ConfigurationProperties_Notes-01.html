@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@ConfigurationProperties binding</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1060px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1060px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>@ConfigurationProperties binding</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1060 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d43-01-title d43-01-desc">
+        <title id="d43-01-title">@ConfigurationProperties binding</title>
+        <desc id="d43-01-desc">Properties under the user prefix are bound by the Spring Boot Binder, with relaxed binding and validation, into a UserConfigurations bean that can be injected anywhere.</desc>
+        <defs>
+          <marker id="d43-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d43-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 232 87 L 280 87" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d43-01-arrow)"/>
+<path d="M 476 88 L 524 88" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d43-01-arrow)"/>
+<path d="M 772 87 L 820 87" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d43-01-arrow)"/>
+<rect x="40" y="40" width="192" height="92" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="136" y="63.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">application.properties</text>
+<text x="136" y="77.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user.name, user.age,</text>
+<text x="136" y="90.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user.address.city,</text>
+<text x="136" y="103.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user.roles[0],</text>
+<text x="136" y="116.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user.preferences.theme</text>
+<rect x="280" y="60" width="196" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="378" y="85.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Spring Boot Binder</text>
+<text x="378" y="98.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">(relaxed binding, validation)</text>
+<rect x="524" y="48" width="248" height="80" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="648" y="72.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">UserConfigurations bean</text>
+<text x="648" y="85.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">(@ConfigurationProperties(prefix =</text>
+<text x="648" y="98.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">user)): fields, nested static classes,</text>
+<text x="648" y="111.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">List, Map</text>
+<rect x="820" y="52" width="200" height="68" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="920" y="76.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">inject it anywhere with</text>
+<text x="920" y="90.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@Autowired or constructor</text>
+<text x="920" y="103.36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">injection</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

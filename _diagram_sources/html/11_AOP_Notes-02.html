@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calling a method on an AOP proxy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 728px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 728px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Spring Boot notes</p>
+    <h1>Calling a method on an AOP proxy</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 728 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d11-02-title d11-02-desc">
+        <title id="d11-02-title">Calling a method on an AOP proxy</title>
+        <desc id="d11-02-desc">The caller invokes the proxy, which runs the @Before advice, calls the real bean, runs any @After advice and returns the result.</desc>
+        <defs>
+          <marker id="d11-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d11-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<line x1="608" y1="96" x2="608" y2="400" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="436" y1="96" x2="436" y2="400" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="260" y1="96" x2="260" y2="400" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="96" y1="96" x2="96" y2="400" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M 96 128 L 258 128" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d11-02-arrow)"/>
+<path d="M 260 168 L 434 168" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d11-02-arrow)"/>
+<path d="M 436 208 L 262 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d11-02-arrow)"/>
+<path d="M 260 248 L 606 248" fill="none" stroke="#f08a59" stroke-width="1.4" marker-end="url(#d11-02-arrow-accent)"/>
+<path d="M 608 288 L 262 288" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d11-02-arrow)"/>
+<path d="M 260 328 L 434 328" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d11-02-arrow)"/>
+<path d="M 260 368 L 98 368" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d11-02-arrow)"/>
+<rect x="130" y="110" width="96" height="12" rx="2" fill="#2d3142"/>
+<text x="178" y="119" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">fetchEmployee()</text>
+<rect x="302" y="150" width="92" height="12" rx="2" fill="#2d3142"/>
+<text x="348" y="159" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">@Before advice</text>
+<rect x="330" y="190" width="36" height="12" rx="2" fill="#2d3142"/>
+<text x="348" y="199" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">DONE</text>
+<rect x="312" y="230" width="72" height="12" rx="2" fill="#2d3142"/>
+<text x="348" y="239" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">REAL METHOD</text>
+<rect x="500" y="270" width="44" height="12" rx="2" fill="#2d3142"/>
+<text x="522" y="279" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESULT</text>
+<rect x="280" y="310" width="136" height="12" rx="2" fill="#2d3142"/>
+<text x="348" y="319" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">@After advice (if any)</text>
+<rect x="156" y="350" width="44" height="12" rx="2" fill="#2d3142"/>
+<text x="178" y="359" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RESULT</text>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#2d3142"/>
+<rect x="40" y="40" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="96" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Caller</text>
+<text x="96" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">controller</text>
+<rect x="184" y="40" width="152" height="56" rx="6" fill="#2d3142"/>
+<rect x="184" y="40" width="152" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="260" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Proxy of Employee</text>
+<rect x="376" y="40" width="124" height="56" rx="6" fill="#2d3142"/>
+<rect x="376" y="40" width="124" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="436" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Aspect advice</text>
+<rect x="528" y="40" width="160" height="56" rx="6" fill="#2d3142"/>
+<rect x="528" y="40" width="160" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="608" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Real Employee bean</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

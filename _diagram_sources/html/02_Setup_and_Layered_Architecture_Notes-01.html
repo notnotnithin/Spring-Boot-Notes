@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layered architecture of a Spring Boot app</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 864px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 864px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Layered architecture of a Spring Boot app</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 864 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d02-01-title d02-01-desc">
+        <title id="d02-01-title">Layered architecture of a Spring Boot app</title>
+        <desc id="d02-01-desc">Requests pass from clients through the controller, service and repository layers to the database, with DTOs, utilities, configuration and entities supporting the layers.</desc>
+        <defs>
+          <marker id="d02-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d02-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 136 156 L 184 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d02-01-arrow)" marker-start="url(#d02-01-arrow)"/>
+<path d="M 332 156 L 380 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d02-01-arrow)"/>
+<path d="M 508 156 L 556 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d02-01-arrow)" marker-start="url(#d02-01-arrow)"/>
+<path d="M 704 156 L 752 156" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d02-01-arrow)" marker-start="url(#d02-01-arrow)"/>
+<path d="M 259 224 L 259 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d02-01-arrow)"/>
+<path d="M 444 224 L 444 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d02-01-arrow)"/>
+<path d="M 444 88 L 444 132" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d02-01-arrow)"/>
+<path d="M 631 224 L 631 180" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d02-01-arrow)"/>
+<rect x="40" y="132" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="88" y="159.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Clients</text>
+<rect x="184" y="132" width="148" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="258" y="159.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Controller Layer</text>
+<rect x="380" y="132" width="128" height="48" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="444" y="159.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Service Layer</text>
+<rect x="556" y="132" width="148" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="630" y="159.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Repository Layer</text>
+<path d="M 752 134 A 36 6 0 0 1 824 134 L 824 178 A 36 6 0 0 1 752 178 Z" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<path d="M 752 134 A 36 6 0 0 0 824 134" fill="none" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="788" y="162.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DB</text>
+<rect x="212" y="224" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="260" y="251.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DTO</text>
+<rect x="396" y="224" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="444" y="251.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Utility</text>
+<rect x="380" y="40" width="128" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="444" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Configuration</text>
+<rect x="584" y="224" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="632" y="251.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Entity</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

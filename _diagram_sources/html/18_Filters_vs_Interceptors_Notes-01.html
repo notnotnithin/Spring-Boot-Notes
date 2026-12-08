@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filters and interceptors in the request path</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 940px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 940px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>Filters and interceptors in the request path</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 940 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d18-01-title d18-01-desc">
+        <title id="d18-01-title">Filters and interceptors in the request path</title>
+        <desc id="d18-01-desc">Servlet filters run for every servlet in order, then the DispatcherServlet runs Spring MVC interceptors before the controller; other servlets get the filters but not the interceptors.</desc>
+        <defs>
+          <marker id="d18-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d18-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<g transform="translate(0 36)">
+<rect x="432" y="4" width="468" height="112" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="444" y="21" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Servlet level: Filters (agnostic of the servlet)</text>
+<rect x="248" y="156" width="488" height="112" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="260" y="173" fill="#949eb2" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.04em">Spring MVC level: Interceptors (specific to DispatcherServlet)</text>
+<path d="M 172 68 L 260 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 388 68 L 452 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 548 68 L 616 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 712 68 L 784 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 816 92 L 816 128 A 8 8 0 0 1 808 136 L 130 136 A 8 8 0 0 0 122 144 L 122 192" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 848 92 L 848 116 A 8 8 0 0 1 840 124 L 840 124 A 8 8 0 0 0 832 132 L 832 192" fill="none" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#d18-01-arrow)"/>
+<path d="M 204 220 L 268 220" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 380 220 L 444 220" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<path d="M 556 220 L 612 220" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d18-01-arrow)"/>
+<rect x="76" y="44" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="124" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Request</text>
+<rect x="260" y="40" width="128" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="324" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Tomcat</text>
+<text x="324" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Servlet container</text>
+<rect x="452" y="40" width="96" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="500" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Filter 1</text>
+<text x="500" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">order 1</text>
+<rect x="616" y="40" width="96" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="664" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Filter 2</text>
+<text x="664" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">order 2</text>
+<rect x="784" y="44" width="96" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="832" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Filter n</text>
+<rect x="40" y="192" width="164" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="122" y="217.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DispatcherServlet</text>
+<text x="122" y="230.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Spring servlet, maps /*</text>
+<rect x="268" y="192" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="324" y="215.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Interceptor</text>
+<text x="324" y="231.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">1.preHandle</text>
+<rect x="444" y="192" width="112" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="500" y="215.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Interceptor</text>
+<text x="500" y="231.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">2.preHandle</text>
+<rect x="612" y="196" width="104" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="664" y="223.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Controller</text>
+<rect x="764" y="192" width="136" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="832" y="217.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Other servlets</text>
+<text x="832" y="230.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">REST, SOAP, ...</text>
+</g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

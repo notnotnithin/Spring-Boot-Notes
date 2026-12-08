@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPA architecture</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1416px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1416px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>JPA architecture</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1416 472" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d23-01-title d23-01-desc">
+        <title id="d23-01-title">JPA architecture</title>
+        <desc id="d23-01-desc">A persistence unit creates one EntityManagerFactory, which creates many EntityManagers, each managing its own persistence context of entities; JPQL goes through the dialect as SQL to the JDBC driver and the database.</desc>
+        <defs>
+          <marker id="d23-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d23-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 216 112 L 368 112" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 544 102.667 L 552 102.667 A 8 8 0 0 0 560 94.6667 L 560 76 A 8 8 0 0 1 568 68 L 700 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 544 121.333 L 552 121.333 A 8 8 0 0 1 560 129.333 L 560 144 A 8 8 0 0 0 568 152 L 700 152" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 840 68 L 980 68" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 840 152 L 980 152" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 1164 68 L 1172 68 A 8 8 0 0 1 1180 76 L 1180 92 A 8 8 0 0 0 1188 100 L 1228 100" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 1164 152 L 1172 152 A 8 8 0 0 0 1180 144 L 1180 124 A 8 8 0 0 1 1188 116 L 1228 116" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 1298 132 L 1298 208" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 1299 264 L 1299 296" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<path d="M 1300 344 L 1300 376" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-01-arrow)"/>
+<rect x="238" y="94" width="108" height="12" rx="2" fill="#2d3142"/>
+<text x="292" y="103" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">IS USED TO CREATE</text>
+<rect x="580" y="50" width="100" height="12" rx="2" fill="#2d3142"/>
+<text x="630" y="59" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">creates (1:Many)</text>
+<rect x="868" y="50" width="84" height="12" rx="2" fill="#2d3142"/>
+<text x="910" y="59" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">manages (1:1)</text>
+<rect x="1306" y="164" width="36" height="12" rx="2" fill="#2d3142"/>
+<text x="1324" y="173" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">JPQL</text>
+<rect x="1307" y="274" width="28" height="12" rx="2" fill="#2d3142"/>
+<text x="1321" y="283" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SQL</text>
+<rect x="40" y="88" width="176" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="128" y="115.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Persistence Unit (1)</text>
+<rect x="368" y="84" width="176" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="456" y="109.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">EntityManagerFactory</text>
+<text x="456" y="122.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">1 per unit</text>
+<rect x="700" y="44" width="140" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="770" y="71.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">EntityManager 1</text>
+<rect x="700" y="128" width="140" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="770" y="155.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">EntityManager N</text>
+<rect x="980" y="40" width="184" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="1072" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Persistence Context 1</text>
+<text x="1072" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">first level cache</text>
+<rect x="980" y="128" width="184" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1072" y="155.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Persistence Context N</text>
+<rect x="1228" y="84" width="140" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1298" y="111.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Entities (Many)</text>
+<rect x="1220" y="208" width="156" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1298" y="233.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Dialect</text>
+<text x="1298" y="246.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">provider generates SQL</text>
+<rect x="1236" y="296" width="128" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1300" y="323.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">JDBC / Driver</text>
+<path d="M 1264 382 A 36 6 0 0 1 1336 382 L 1336 426 A 36 6 0 0 1 1264 426 Z" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<path d="M 1264 382 A 36 6 0 0 0 1336 382" fill="none" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="1300" y="410.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DB</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

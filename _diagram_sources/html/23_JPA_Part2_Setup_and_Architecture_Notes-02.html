@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPA entity lifecycle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 856px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 856px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">State machine · Spring Boot notes</p>
+    <h1>JPA entity lifecycle</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 856 376" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d23-02-title d23-02-desc">
+        <title id="d23-02-title">JPA entity lifecycle</title>
+        <desc id="d23-02-desc">A new entity becomes managed on persist; a managed entity can be detached and merged back, removed and persisted again, and is synchronised with the database on flush, find, get or query.</desc>
+        <defs>
+          <marker id="d23-02-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d23-02-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 188 188 L 296 188" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<path d="M 362.667 164 L 362.667 88" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<path d="M 429.333 88 L 429.333 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<path d="M 496 188 L 720 188" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)" marker-start="url(#d23-02-arrow)"/>
+<path d="M 362.667 212 L 362.667 288" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<path d="M 429.333 288 L 429.333 212" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<path d="M 496 312 L 748 312 A 8 8 0 0 0 756 304 L 756 216" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d23-02-arrow)"/>
+<rect x="210" y="170" width="64" height="12" rx="2" fill="#2d3142"/>
+<text x="242" y="179" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">persist()</text>
+<rect x="206.667" y="120" width="148" height="12" rx="2" fill="#2d3142"/>
+<text x="280.667" y="129" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">detach(entity) / close()</text>
+<rect x="437.333" y="120" width="84" height="12" rx="2" fill="#2d3142"/>
+<text x="479.333" y="129" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">merge(entity)</text>
+<rect x="518" y="170" width="180" height="12" rx="2" fill="#2d3142"/>
+<text x="608" y="179" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">flush() / find(), get(), query</text>
+<rect x="298.667" y="244" width="56" height="12" rx="2" fill="#2d3142"/>
+<text x="326.667" y="253" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">remove()</text>
+<rect x="437.333" y="244" width="64" height="12" rx="2" fill="#2d3142"/>
+<text x="469.333" y="253" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">persist()</text>
+<rect x="764" y="258" width="52" height="12" rx="2" fill="#2d3142"/>
+<text x="790" y="267" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">flush()</text>
+<rect x="40" y="160" width="148" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="114" y="185.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">New (Transient):</text>
+<text x="114" y="198.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">new UserEntity()</text>
+<rect x="296" y="164" width="200" height="48" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="396" y="191.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Managed (Persistent)</text>
+<rect x="296" y="40" width="200" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="396" y="67.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Detached</text>
+<rect x="296" y="288" width="200" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="396" y="315.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Removed</text>
+<path d="M 720 166 A 36 6 0 0 1 792 166 L 792 210 A 36 6 0 0 1 720 210 Z" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<path d="M 720 166 A 36 6 0 0 0 792 166" fill="none" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="756" y="194.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DB</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

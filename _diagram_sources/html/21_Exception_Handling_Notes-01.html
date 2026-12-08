@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HandlerExceptionResolver hierarchy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #2d3142; color: #f5f5f5;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 980px; width: 100%; }
+    .eyebrow { font-family: 'Geist Mono', monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+               text-transform: uppercase; color: #bfc0c0; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: 1.75rem; font-weight: 400; letter-spacing: -0.02em;
+         line-height: 1.15; color: #f5f5f5; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 980px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Spring Boot notes</p>
+    <h1>HandlerExceptionResolver hierarchy</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 980 488" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="d21-01-title d21-01-desc">
+        <title id="d21-01-title">HandlerExceptionResolver hierarchy</title>
+        <desc id="d21-01-desc">HandlerExceptionResolverComposite runs the resolvers in order; ExceptionHandler, ResponseStatus and DefaultHandler resolvers extend the abstract base, and DefaultErrorAttributes builds the default error body.</desc>
+        <defs>
+          <marker id="d21-01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
+          <marker id="d21-01-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#f08a59"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#2d3142"/>
+<path d="M 460 96 L 460 104 A 8 8 0 0 1 452 112 L 204 112 A 8 8 0 0 0 196 120 L 196 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 512 96 L 512 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 564 96 L 564 104 A 8 8 0 0 0 572 112 L 800 112 A 8 8 0 0 1 808 120 L 808 164" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 446 220 L 446 228 A 8 8 0 0 1 438 236 L 202 236 A 8 8 0 0 0 194 244 L 194 292" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 512 220 L 512 288" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 578 220 L 578 228 A 8 8 0 0 0 586 236 L 800 236 A 8 8 0 0 1 808 244 L 808 288" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<path d="M 195 340 L 195 392" fill="none" stroke="#bfc0c0" stroke-width="1.2" marker-end="url(#d21-01-arrow)"/>
+<rect x="408" y="40" width="208" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="512" y="65.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HandlerExceptionResolver</text>
+<text x="512" y="78.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">interface</text>
+<rect x="56" y="164" width="280" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="196" y="189.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">HandlerExceptionResolverComposite:</text>
+<text x="196" y="202.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">runs the resolvers left to right</text>
+<rect x="380" y="164" width="264" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="512" y="189.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AbstractHandlerExceptionResolver</text>
+<text x="512" y="202.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">abstract</text>
+<rect x="708" y="164" width="200" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="808" y="189.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DefaultErrorAttributes:</text>
+<text x="808" y="202.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">builds the default error body</text>
+<rect x="40" y="292" width="308" height="48" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="194" y="319.52" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">AbstractHandlerMethodExceptionResolver</text>
+<rect x="380" y="288" width="264" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="512" y="313.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ResponseStatusExceptionResolver:</text>
+<text x="512" y="326.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@ResponseStatus, ResponseStatusException</text>
+<rect x="676" y="288" width="264" height="56" rx="6" fill="#393e53" stroke="rgba(245,245,245,0.32)" stroke-width="1"/>
+<text x="808" y="313.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">DefaultHandlerExceptionResolver:</text>
+<text x="808" y="326.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Spring&#x27;s own exceptions (405, 400 ...)</text>
+<rect x="56" y="392" width="280" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
+<text x="196" y="417.02" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ExceptionHandlerExceptionResolver:</text>
+<text x="196" y="430.86" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">@ExceptionHandler, @ControllerAdvice</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
