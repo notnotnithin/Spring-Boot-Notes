@@ -1,7 +1,7 @@
 # Spring Boot – Profiles (Spring Boot #10)
 
 <!-- nav -->
-⬅ [09 Spring Boot – @ConditionalOnProperty](09_ConditionalOnProperty_Notes.md) · [Index](00_Spring_Boot_Index.md) · [11 Spring Boot – AOP (Aspect Oriented Programming)](11_AOP_Notes.md) ➡
+⬅ [09 Spring Boot – @ConditionalOnProperty](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/09_ConditionalOnProperty_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [11 Spring Boot – AOP (Aspect Oriented Programming)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1zTdvVUDWwL0QQ48RJ0jLmVRde29W5GXu/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1Y1FF8szVjoqEW8-GhpBThvxuYhhf4aLk/view?usp=drive_link.
@@ -177,5 +177,5 @@ spring.profiles.active=app2
 ---
 
 <!-- nav -->
-⬅ [09 Spring Boot – @ConditionalOnProperty](09_ConditionalOnProperty_Notes.md) · [Index](00_Spring_Boot_Index.md) · [11 Spring Boot – AOP (Aspect Oriented Programming)](11_AOP_Notes.md) ➡
+⬅ [09 Spring Boot – @ConditionalOnProperty](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/09_ConditionalOnProperty_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [11 Spring Boot – AOP (Aspect Oriented Programming)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Spring Boot – AOP (Aspect Oriented Programming) (Spring Boot #11)
 
 <!-- nav -->
-⬅ [10 Spring Boot – Profiles](10_Profile_Notes.md) · [Index](00_Spring_Boot_Index.md) · [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](12_Transactional_Part1_Notes.md) ➡
+⬅ [10 Spring Boot – Profiles](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/10_Profile_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/12_Transactional_Part1_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/17HyrB63q40jFytNo-Y9RE4nnUTq7_lEy/view?usp=drive_link (typed notes), handwritten versions https://drive.google.com/file/d/1z7Owlrq2kB9m19DXHu563yBe1_XjN2CB/view?usp=drive_link and https://drive.google.com/file/d/1wDT5eUrSp7ekSD-mYcGlmWpc9zknNhw-/view?usp=drive_link. Every pointcut example in this note was run on Spring Boot 3.5 and behaved as described.
@@ -336,5 +336,5 @@ The bean that gets injected is actually the **proxy.** When the caller invokes t
 ---
 
 <!-- nav -->
-⬅ [10 Spring Boot – Profiles](10_Profile_Notes.md) · [Index](00_Spring_Boot_Index.md) · [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](12_Transactional_Part1_Notes.md) ➡
+⬅ [10 Spring Boot – Profiles](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/10_Profile_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/12_Transactional_Part1_Notes.md) ➡
 <!-- nav -->

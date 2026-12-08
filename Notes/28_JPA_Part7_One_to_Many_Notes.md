@@ -1,12 +1,12 @@
 # Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many (Spring Boot #28)
 
 <!-- nav -->
-⬅ [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](27_JPA_Part6_One_to_One_Notes.md) · [Index](00_Spring_Boot_Index.md) · [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](29_JPA_Part8_Derived_and_JPQL_Notes.md) ➡
+⬅ [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1CkoG2O9NsYu33qYaspn5k4bFlP2rt8LM/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The generated tables and the orphan behaviour were verified by running on Spring Boot 3.5 with H2.
 
-Prerequisite: [27 JPA Part 6](27_JPA_Part6_One_to_One_Notes.md) (cascade types, eager and lazy, owner and inverse side).
+Prerequisite: [27 JPA Part 6](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) (cascade types, eager and lazy, owner and inverse side).
 
 ## 1. `@OneToMany` unidirectional
 
@@ -218,7 +218,7 @@ public class OrderDetails {
 }
 ```
 
-`order_details` has the column `user_id_owing_fk` (verified). **The owning side is always the MANY side** (the table that stores the FK). The `@JsonIdentityInfo` on both entities avoids the infinite JSON recursion (see [27 Part 6](27_JPA_Part6_One_to_One_Notes.md)); a DTO is the cleaner option.
+`order_details` has the column `user_id_owing_fk` (verified). **The owning side is always the MANY side** (the table that stores the FK). The `@JsonIdentityInfo` on both entities avoids the infinite JSON recursion (see [27 Part 6](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md)); a DTO is the cleaner option.
 
 Important: **keep both sides in sync in code** (`order.setUserDetails(user)` and `user.getOrderDetails().add(order)`), because only the owning side writes the FK column.
 
@@ -422,5 +422,5 @@ Use a `Set` instead of a `List` for many-to-many collections in real projects: r
 ---
 
 <!-- nav -->
-⬅ [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](27_JPA_Part6_One_to_One_Notes.md) · [Index](00_Spring_Boot_Index.md) · [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](29_JPA_Part8_Derived_and_JPQL_Notes.md) ➡
+⬅ [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md) ➡
 <!-- nav -->

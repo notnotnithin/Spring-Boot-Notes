@@ -1,7 +1,7 @@
 # Spring Boot – JPA, Part 4: Second Level Cache (Spring Boot #25)
 
 <!-- nav -->
-⬅ [24 Spring Boot – JPA, Part 3: First Level Cache](24_JPA_Part3_First_Level_Cache_Notes.md) · [Index](00_Spring_Boot_Index.md) · [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](26_JPA_Part5_DTO_to_Table_Notes.md) ➡
+⬅ [24 Spring Boot – JPA, Part 3: First Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/24_JPA_Part3_First_Level_Cache_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/26_JPA_Part5_DTO_to_Table_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1rAoppmeNzzrrBnrvgq2mjlgke_gjCXQk/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1q3SnpHRPu3DWsiKS-T8DAhNJjYjaJTD1/view?usp=drive_link. (The first level cache behaviour was verified by running; the Ehcache configuration below is as taught in the video.)
@@ -256,5 +256,5 @@ Safe and consistent, a bit slower.
 ---
 
 <!-- nav -->
-⬅ [24 Spring Boot – JPA, Part 3: First Level Cache](24_JPA_Part3_First_Level_Cache_Notes.md) · [Index](00_Spring_Boot_Index.md) · [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](26_JPA_Part5_DTO_to_Table_Notes.md) ➡
+⬅ [24 Spring Boot – JPA, Part 3: First Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/24_JPA_Part3_First_Level_Cache_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/26_JPA_Part5_DTO_to_Table_Notes.md) ➡
 <!-- nav -->

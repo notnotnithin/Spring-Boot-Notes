@@ -1,12 +1,12 @@
 # Spring Boot – Security, Part 6: JWT Authentication Implementation (Spring Boot #38)
 
 <!-- nav -->
-⬅ [37 Spring Boot – Security, Part 5: JWT Basics](37_Security_Part5_JWT_Basics_Notes.md) · [Index](00_Spring_Boot_Index.md) · [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](39_Security_Part7_OAuth_and_OIDC_Notes.md) ➡
+⬅ [37 Spring Boot – Security, Part 5: JWT Basics](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/14GgIwnzFW50cSV4mx_hcU2Vd8gHPAeXN/view?usp=drive_link (main), the code in the GitLab repository `interviewcodingpractise` (`learningspringboot/JWT`, https://gitlab.com/shrayansh8/interviewcodingpractise/-/tree/main/src/main/java/com/conceptandcoding/learningspringboot/JWT), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The repository's JWT package was compiled and run on Spring Boot 3.5 (register, generate token, call a protected API, tampered and garbage tokens, refresh); the outputs below are from that run.
 
-Prerequisite: [37 JWT Basics](37_Security_Part5_JWT_Basics_Notes.md) and the architecture in [33](33_Security_Part1_Setup_and_Architecture_Notes.md).
+Prerequisite: [37 JWT Basics](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) and the architecture in [33](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md).
 
 ## 1. JWT authentication in a nutshell
 
@@ -27,7 +27,7 @@ It is a **stateless** authentication method: the server keeps no session. A JWT 
 
 ## 2. First: user creation (dynamic)
 
-The `/api/user-register` API: we create a user (with username, password and role). We have already seen this in [34](34_Security_Part2_User_Creation_Notes.md).
+The `/api/user-register` API: we create a user (with username, password and role). We have already seen this in [34](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md).
 
 ```java
 @RestController
@@ -641,5 +641,5 @@ http.authorizeHttpRequests(auth -> auth
 ---
 
 <!-- nav -->
-⬅ [37 Spring Boot – Security, Part 5: JWT Basics](37_Security_Part5_JWT_Basics_Notes.md) · [Index](00_Spring_Boot_Index.md) · [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](39_Security_Part7_OAuth_and_OIDC_Notes.md) ➡
+⬅ [37 Spring Boot – Security, Part 5: JWT Basics](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) ➡
 <!-- nav -->

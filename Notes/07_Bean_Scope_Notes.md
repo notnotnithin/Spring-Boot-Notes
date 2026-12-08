@@ -1,7 +1,7 @@
 # Spring Boot – Bean Scope (Spring Boot #7)
 
 <!-- nav -->
-⬅ [06 Spring Boot – Dependency Injection](06_Dependency_Injection_Notes.md) · [Index](00_Spring_Boot_Index.md) · [08 Spring Boot – Dynamic Initialized Beans](08_Dynamic_initialized_Beans_Notes.md) ➡
+⬅ [06 Spring Boot – Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [08 Spring Boot – Dynamic Initialized Beans](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/08_Dynamic_initialized_Beans_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1mx9uh0eNiRpL-PRKSm-l3cJi4AITQ_HL/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1NdatPKCp-_oj2SWu-wjlEqsuH6FN4OjB/view?usp=drive_link (it also lists the fifth scope, Application).
@@ -245,5 +245,5 @@ For a normal Spring Boot app there is a single container, so `application` behav
 ---
 
 <!-- nav -->
-⬅ [06 Spring Boot – Dependency Injection](06_Dependency_Injection_Notes.md) · [Index](00_Spring_Boot_Index.md) · [08 Spring Boot – Dynamic Initialized Beans](08_Dynamic_initialized_Beans_Notes.md) ➡
+⬅ [06 Spring Boot – Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [08 Spring Boot – Dynamic Initialized Beans](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/08_Dynamic_initialized_Beans_Notes.md) ➡
 <!-- nav -->

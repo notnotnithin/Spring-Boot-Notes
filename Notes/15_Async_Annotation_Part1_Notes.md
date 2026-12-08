@@ -1,7 +1,7 @@
 # Spring Boot – @Async, Part 1: Thread Pools and Executors (Spring Boot #15)
 
 <!-- nav -->
-⬅ [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](14_Transactional_Part3_Notes.md) · [Index](00_Spring_Boot_Index.md) · [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](16_Async_Annotation_Part2_Notes.md) ➡
+⬅ [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/16_Async_Annotation_Part2_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1gw3frdhMRJY47k9kji7sMellmtu4hfSQ/view?usp=drive_link. Every use case below was run on Spring Boot 3.5 and the behaviour matched.
@@ -280,5 +280,5 @@ Now plain `@Async` always uses this executor (`MyThread-1`, `MyThread-2`, ...), 
 ---
 
 <!-- nav -->
-⬅ [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](14_Transactional_Part3_Notes.md) · [Index](00_Spring_Boot_Index.md) · [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](16_Async_Annotation_Part2_Notes.md) ➡
+⬅ [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/16_Async_Annotation_Part2_Notes.md) ➡
 <!-- nav -->

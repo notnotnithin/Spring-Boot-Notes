@@ -1,7 +1,7 @@
 # Spring Boot – Security, Part 4: Basic Authentication (Spring Boot #36)
 
 <!-- nav -->
-⬅ [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](35_Security_Part3_Form_Based_Authentication_Notes.md) · [Index](00_Spring_Boot_Index.md) · [37 Spring Boot – Security, Part 5: JWT Basics](37_Security_Part5_JWT_Basics_Notes.md) ➡
+⬅ [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [37 Spring Boot – Security, Part 5: JWT Basics](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/17oyaGwIItZpsRyQsDjXwHr1WUuFcVUAe/view?usp=drive_link (typed notes), handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The responses below were verified by running Spring Boot 3.5.
@@ -20,7 +20,7 @@ Example for `alice:pw1`: `Authorization: Basic YWxpY2U6cHcx`.
 
 ## 2. Step by step
 
-**1st: create a user.** All possible ways to create users (and to create them dynamically, the industry standard way, in a DB or in memory) are in [34 User Creation](34_Security_Part2_User_Creation_Notes.md). For testing:
+**1st: create a user.** All possible ways to create users (and to create them dynamically, the industry standard way, in a DB or in memory) are in [34 User Creation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md). For testing:
 
 ```properties
 # creating username and password and assigning the ROLE to the user
@@ -70,7 +70,7 @@ public UsernamePasswordAuthenticationToken convert(HttpServletRequest request) {
 
 ## 3. The flow
 
-If the form based authentication flow ([35](35_Security_Part3_Form_Based_Authentication_Notes.md)) is understood properly, this one is very similar. Within the Security Filter Chain:
+If the form based authentication flow ([35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md)) is understood properly, this one is very similar. Within the Security Filter Chain:
 
 ![Basic flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/36_Security_Part4_Basic_Authentication_Notes-01.png)
 
@@ -139,7 +139,7 @@ Verified results:
 | with wrong password | `401` |
 | with a valid user but without the required role (for example only `ROLE_ADMIN`) | `403 Forbidden` |
 
-**Authorization works exactly as in form login:** the `AuthorizationFilter` compares the roles in the `SecurityContext` with what the endpoint needs ([35](35_Security_Part3_Form_Based_Authentication_Notes.md)).
+**Authorization works exactly as in form login:** the `AuthorizationFilter` compares the roles in the `SecurityContext` with what the endpoint needs ([35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md)).
 
 ## 5. Disadvantages of Basic Authentication
 
@@ -150,12 +150,12 @@ Verified results:
    b. **Extra work** like decoding, hashing the incoming password (bcrypt is deliberately slow), fetching the username and password from the DB, comparing, and so on, **on every request.**
    c. A **DB lookup** to fetch user details, which also increases latency.
 
-That is why **token based** authentication (JWT, [37](37_Security_Part5_JWT_Basics_Notes.md)) exists: authenticate once, then carry a signed token.
+That is why **token based** authentication (JWT, [37](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md)) exists: authenticate once, then carry a signed token.
 
 **In simple words:** Basic authentication is showing your ID card at every door. It needs no memory on the server, but you hand over your real credentials every time, and the guard does the slow ID check every time.
 
 ---
 
 <!-- nav -->
-⬅ [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](35_Security_Part3_Form_Based_Authentication_Notes.md) · [Index](00_Spring_Boot_Index.md) · [37 Spring Boot – Security, Part 5: JWT Basics](37_Security_Part5_JWT_Basics_Notes.md) ➡
+⬅ [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [37 Spring Boot – Security, Part 5: JWT Basics](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) ➡
 <!-- nav -->

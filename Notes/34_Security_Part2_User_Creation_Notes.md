@@ -1,10 +1,10 @@
 # Spring Boot – Security, Part 2: User Creation and Password Encoding (Spring Boot #34)
 
 <!-- nav -->
-⬅ [33 Spring Boot – Security, Part 1: Setup and Architecture](33_Security_Part1_Setup_and_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](35_Security_Part3_Form_Based_Authentication_Notes.md) ➡
+⬅ [33 Spring Boot – Security, Part 1: Setup and Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1HKMoc-gPt8Sv05ePDcJmRg_XXA2_h1Ua/view?usp=drive_link (the single Drive file titled "Security Part 2 and Part 3"; this note covers its user creation half, [35 Form Based Authentication](35_Security_Part3_Form_Based_Authentication_Notes.md) covers the rest), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The default user, `{noop}` / `{bcrypt}` encoders and the login behaviour were verified by running Spring Boot 3.5.
+Sources: https://drive.google.com/file/d/1HKMoc-gPt8Sv05ePDcJmRg_XXA2_h1Ua/view?usp=drive_link (the single Drive file titled "Security Part 2 and Part 3"; this note covers its user creation half, [35 Form Based Authentication](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) covers the rest), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The default user, `{noop}` / `{bcrypt}` encoders and the login behaviour were verified by running Spring Boot 3.5.
 
 Before we proceed with the authentication and authorization methods, we first need to see the **user creation process,** because that is the first step: authentication and authorization happen only **after a user exists.**
 
@@ -319,7 +319,7 @@ public class SecurityConfig {
 }
 ```
 
-(`csrf.disable()` is fine here because the example uses stateless HTTP Basic; for session based form login keep CSRF on, [35](35_Security_Part3_Form_Based_Authentication_Notes.md).)
+(`csrf.disable()` is fine here because the example uses stateless HTTP Basic; for session based form login keep CSRF on, [35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md).)
 
 ## 5. Summary
 
@@ -335,5 +335,5 @@ public class SecurityConfig {
 ---
 
 <!-- nav -->
-⬅ [33 Spring Boot – Security, Part 1: Setup and Architecture](33_Security_Part1_Setup_and_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](35_Security_Part3_Form_Based_Authentication_Notes.md) ➡
+⬅ [33 Spring Boot – Security, Part 1: Setup and Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [35 Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection (Spring Boot #32)
 
 <!-- nav -->
-⬅ [31 Spring Boot – JPA, Part 10: Specification API](31_JPA_Part10_Specification_API_Notes.md) · [Index](00_Spring_Boot_Index.md) · [33 Spring Boot – Security, Part 1: Setup and Architecture](33_Security_Part1_Setup_and_Architecture_Notes.md) ➡
+⬅ [31 Spring Boot – JPA, Part 10: Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [33 Spring Boot – Security, Part 1: Setup and Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1JINOQHR7j2B-R_9IaduT6wDn1MLpKfTX/view?usp=drive_link (typed notes), handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The CSRF, session and CORS behaviour was checked on Spring Boot 3.5 with Spring Security 6.
@@ -227,7 +227,7 @@ public List<UserDetails> findByName(String name) {
 }
 ```
 
-The value is sent separately from the SQL text, so it can never change the structure of the query. Derived queries, JPQL with parameters and the Criteria API are safe in the same way (see [29 JPA Part 8](29_JPA_Part8_Derived_and_JPQL_Notes.md)); the danger is **string concatenation.**
+The value is sent separately from the SQL text, so it can never change the structure of the query. Derived queries, JPQL with parameters and the Criteria API are safe in the same way (see [29 JPA Part 8](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md)); the danger is **string concatenation.**
 
 ## 5. Summary
 
@@ -238,12 +238,12 @@ The value is sent separately from the SQL text, so it can never change the struc
 | **CORS** | not an attack: browsers block cross-origin calls | server allows specific origins, methods and headers |
 | **SQL injection** | string concatenation in SQL | parameterised queries |
 
-To protect resources from these attacks we also need **authentication** (who are you) and **authorization** (what are you allowed to do): that is what Spring Security gives us, starting in [33 Setup and Architecture](33_Security_Part1_Setup_and_Architecture_Notes.md).
+To protect resources from these attacks we also need **authentication** (who are you) and **authorization** (what are you allowed to do): that is what Spring Security gives us, starting in [33 Setup and Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md).
 
 **In simple words:** CSRF makes your own browser act for you without your knowledge, XSS plants a script in a page other people trust, CORS is the browser's rule about who may talk to whom, and SQL injection sneaks SQL into a form field. Tokens, escaping, allow-lists and parameters are the cures.
 
 ---
 
 <!-- nav -->
-⬅ [31 Spring Boot – JPA, Part 10: Specification API](31_JPA_Part10_Specification_API_Notes.md) · [Index](00_Spring_Boot_Index.md) · [33 Spring Boot – Security, Part 1: Setup and Architecture](33_Security_Part1_Setup_and_Architecture_Notes.md) ➡
+⬅ [31 Spring Boot – JPA, Part 10: Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [33 Spring Boot – Security, Part 1: Setup and Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md) ➡
 <!-- nav -->

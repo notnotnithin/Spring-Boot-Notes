@@ -1,16 +1,16 @@
 # Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless (Spring Boot #40)
 
 <!-- nav -->
-⬅ [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](39_Security_Part7_OAuth_and_OIDC_Notes.md) · [Index](00_Spring_Boot_Index.md) · [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](41_Security_Part9_Method_Security_Notes.md) ➡
+⬅ [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1KyVQvaGbSFeMAl9cVgY27Zwgy68UevSn/view?usp=drive_link (the same single Drive file as [39 OAuth and OIDC](39_Security_Part7_OAuth_and_OIDC_Notes.md), second half), the GitLab repository `interviewcodingpractise` (`learningspringboot/OAuth`: `SecurityConfigForOAuth`, `CustomOAuth2SuccessHandler`, `OAuthValidationFilter`, `OAuthTokenValidatorUtil`, `UserDetailsController`, https://gitlab.com/shrayansh8/interviewcodingpractise/-/tree/main/src/main/java/com/conceptandcoding/learningspringboot/OAuth), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link. This part needs a real provider account (Auth0 / GitLab) to run, so the code is as taught and as in the repository; the Spring Security filter and provider names come from the video's debugger walk through.
+Sources: https://drive.google.com/file/d/1KyVQvaGbSFeMAl9cVgY27Zwgy68UevSn/view?usp=drive_link (the same single Drive file as [39 OAuth and OIDC](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md), second half), the GitLab repository `interviewcodingpractise` (`learningspringboot/OAuth`: `SecurityConfigForOAuth`, `CustomOAuth2SuccessHandler`, `OAuthValidationFilter`, `OAuthTokenValidatorUtil`, `UserDetailsController`, https://gitlab.com/shrayansh8/interviewcodingpractise/-/tree/main/src/main/java/com/conceptandcoding/learningspringboot/OAuth), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link. This part needs a real provider account (Auth0 / GitLab) to run, so the code is as taught and as in the repository; the Spring Security filter and provider names come from the video's debugger walk through.
 
-Prerequisite: [39 OAuth 2.0 vs OIDC and client registration](39_Security_Part7_OAuth_and_OIDC_Notes.md).
+Prerequisite: [39 OAuth 2.0 vs OIDC and client registration](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md).
 
 ## 1. The minimal setup: `oauth2Login`
 
-With only the `pom.xml` dependency, the `application.properties` of [39](39_Security_Part7_OAuth_and_OIDC_Notes.md) and this configuration, **the complete OAuth2 flow runs:**
+With only the `pom.xml` dependency, the `application.properties` of [39](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) and this configuration, **the complete OAuth2 flow runs:**
 
 ```java
 @Configuration
@@ -281,12 +281,12 @@ Now from Postman: log in once in the browser, copy the `id_token`, call `/users`
 
 ## 7. Other OAuth2 grant types
 
-Mentioned in the video's list ([33](33_Security_Part1_Setup_and_Architecture_Notes.md)): **Authorization Code** (this part; stateful or stateless), **Client Credentials** (service to service, the client authenticates with its id and secret, stateless) and **Password grant** (legacy). In Spring they are configured with `spring.security.oauth2.client.registration.<id>.authorization-grant-type=client_credentials` (and used through `WebClient` / `RestClient` with an OAuth2 client interceptor), or on the API side with the **resource server** support.
+Mentioned in the video's list ([33](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md)): **Authorization Code** (this part; stateful or stateless), **Client Credentials** (service to service, the client authenticates with its id and secret, stateless) and **Password grant** (legacy). In Spring they are configured with `spring.security.oauth2.client.registration.<id>.authorization-grant-type=client_credentials` (and used through `WebClient` / `RestClient` with an OAuth2 client interceptor), or on the API side with the **resource server** support.
 
 **In simple words:** we hand the login to someone else (Auth0, GitLab). Spring's built in filters do the redirect dance for us. By default we then get a normal session, which is awkward for APIs, so we swap it for a token: return the ID token after login and check it on every request.
 
 ---
 
 <!-- nav -->
-⬅ [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](39_Security_Part7_OAuth_and_OIDC_Notes.md) · [Index](00_Spring_Boot_Index.md) · [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](41_Security_Part9_Method_Security_Notes.md) ➡
+⬅ [39 Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md) ➡
 <!-- nav -->

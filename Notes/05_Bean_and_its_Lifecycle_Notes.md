@@ -1,7 +1,7 @@
 # Spring Boot – Bean and its Lifecycle (Spring Boot #5)
 
 <!-- nav -->
-⬅ [04 Spring Boot – Web Annotations](04_Annotations_Notes.md) · [Index](00_Spring_Boot_Index.md) · [06 Spring Boot – Dependency Injection](06_Dependency_Injection_Notes.md) ➡
+⬅ [04 Spring Boot – Web Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/04_Annotations_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [06 Spring Boot – Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1wsbMfoGdqbyNT725zZqhxLT5PSQJBcPc/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1Gf55XqAlBIrpHsm-rbbSDdQJobkipUEX/view?usp=drive_link.
@@ -100,7 +100,7 @@ public class AppConfig {
 }
 ```
 
-(Injecting `User` by type then becomes ambiguous; how to pick one is covered in [06 Dependency Injection](06_Dependency_Injection_Notes.md).)
+(Injecting `User` by type then becomes ambiguous; how to pick one is covered in [06 Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md).)
 
 | | `@Component` | `@Bean` |
 |---|---|---|
@@ -172,7 +172,7 @@ public class User {
 **Step 3: inject the dependencies into the constructed bean.**
 
 - For `@Autowired`, Spring **first looks for a bean of the required type**; if a bean is found, it injects it.
-- Different ways of injection: **constructor injection, setter injection, field injection** (each one and which to use is in [06 Dependency Injection](06_Dependency_Injection_Notes.md)).
+- Different ways of injection: **constructor injection, setter injection, field injection** (each one and which to use is in [06 Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md)).
 - If the needed class is itself a managed bean (`@Component`) it is created first and then injected. In the example, `Order` needs `User`:
 
 ```java
@@ -253,5 +253,5 @@ Complete order: **constructor, injection, `@PostConstruct`, (use), `@PreDestroy`
 ---
 
 <!-- nav -->
-⬅ [04 Spring Boot – Web Annotations](04_Annotations_Notes.md) · [Index](00_Spring_Boot_Index.md) · [06 Spring Boot – Dependency Injection](06_Dependency_Injection_Notes.md) ➡
+⬅ [04 Spring Boot – Web Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/04_Annotations_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [06 Spring Boot – Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md) ➡
 <!-- nav -->

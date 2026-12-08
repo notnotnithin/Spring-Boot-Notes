@@ -1,10 +1,10 @@
 # Spring Boot – Security, Part 7: OAuth 2.0 vs OIDC and Registering the Client (Spring Boot #39)
 
 <!-- nav -->
-⬅ [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](38_Security_Part6_JWT_Implementation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](40_Security_Part8_OAuth_Login_Implementation_Notes.md) ➡
+⬅ [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1KyVQvaGbSFeMAl9cVgY27Zwgy68UevSn/view?usp=drive_link (the single Drive file titled "Security Part 8 (OAuth Authentication)", listed for both "Part 7 and Part 8"; this note covers its concepts and set up half, [40 OAuth Login Implementation](40_Security_Part8_OAuth_Login_Implementation_Notes.md) covers the implementation half), the GitLab repository `interviewcodingpractise` (`learningspringboot/OAuth`), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). Client ids and secrets are left out of these notes and replaced by placeholders.
+Sources: https://drive.google.com/file/d/1KyVQvaGbSFeMAl9cVgY27Zwgy68UevSn/view?usp=drive_link (the single Drive file titled "Security Part 8 (OAuth Authentication)", listed for both "Part 7 and Part 8"; this note covers its concepts and set up half, [40 OAuth Login Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md) covers the implementation half), the GitLab repository `interviewcodingpractise` (`learningspringboot/OAuth`), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). Client ids and secrets are left out of these notes and replaced by placeholders.
 
 ## 1. Recap: what is OAuth
 
@@ -112,12 +112,12 @@ spring.security.oauth2.client.provider.auth0.jwk-set-uri=https://<your-tenant>.u
 
 (For well known providers (Google, GitHub, Okta, Facebook) Spring Boot already knows the provider URIs, so only `client-id` and `client-secret` are needed. For others, `issuer-uri` alone is often enough, Spring discovers the rest from `<issuer>/.well-known/openid-configuration`.)
 
-The implementation (`SecurityConfig`, the flow filters, session versus stateless) continues in [40 OAuth Login Implementation](40_Security_Part8_OAuth_Login_Implementation_Notes.md).
+The implementation (`SecurityConfig`, the flow filters, session versus stateless) continues in [40 OAuth Login Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md).
 
 **In simple words:** OAuth says "this app may read your calendar" (permission). OIDC adds "and here is a signed card proving who you are" (identity). To use "Sign in with X", first register your app with X, and tell Spring Boot X's addresses and your app's id and secret.
 
 ---
 
 <!-- nav -->
-⬅ [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](38_Security_Part6_JWT_Implementation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](40_Security_Part8_OAuth_Login_Implementation_Notes.md) ➡
+⬅ [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md) ➡
 <!-- nav -->

@@ -1,10 +1,10 @@
 # Spring Boot – Custom Interceptors and Custom Annotations (Spring Boot #17)
 
 <!-- nav -->
-⬅ [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](16_Async_Annotation_Part2_Notes.md) · [Index](00_Spring_Boot_Index.md) · [18 Spring Boot – Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) ➡
+⬅ [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/16_Async_Annotation_Part2_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [18 Spring Boot – Filters vs Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md) ➡
 <!-- nav -->
 
-Source: https://drive.google.com/file/d/1vrrz89rlN3Zdkndwi2WyWQ2rwkax0yFi/view?usp=drive_link. Prerequisites: [11 AOP](11_AOP_Notes.md) and Java annotations. Every example here was run on Spring Boot 3.5 and produced the output shown.
+Source: https://drive.google.com/file/d/1vrrz89rlN3Zdkndwi2WyWQ2rwkax0yFi/view?usp=drive_link. Prerequisites: [11 AOP](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md) and Java annotations. Every example here was run on Spring Boot 3.5 and produced the output shown.
 
 ## 1. What is an interceptor
 
@@ -21,7 +21,7 @@ There are **two kinds** in this note:
 
 ![Interceptor flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/17_Custom_Interceptors_Notes-01.png)
 
-The `DispatcherServlet` (see [01 Introduction](01_Introduction_Notes.md)) finds the controller and, before calling it, runs the interceptors.
+The `DispatcherServlet` (see [01 Introduction](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/01_Introduction_Notes.md)) finds the controller and, before calling it, runs the interceptors.
 
 ```java
 @RestController
@@ -274,5 +274,5 @@ The pointcut (`@annotation(...)`) selects every method carrying `@MyCustomAnnota
 ---
 
 <!-- nav -->
-⬅ [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](16_Async_Annotation_Part2_Notes.md) · [Index](00_Spring_Boot_Index.md) · [18 Spring Boot – Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) ➡
+⬅ [16 Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/16_Async_Annotation_Part2_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [18 Spring Boot – Filters vs Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Spring Boot – @ConfigurationProperties (Spring Boot #43)
 
 <!-- nav -->
-⬅ [42 Spring Boot – Actuator](42_Actuator_Notes.md) · [Index](00_Spring_Boot_Index.md)
+⬅ [42 Spring Boot – Actuator](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/42_Actuator_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md)
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1b1u8atXsHyP_cNWyPFV7BP5G8ApI3VPs/view?usp=drive_link. Every example below was run on Spring Boot 3.5 and bound as described (including the validation failure and the constructor binding).
@@ -356,12 +356,12 @@ public class ImmutableUserConfiguration {
 | Relaxed binding (`first-name` = `firstName`) | limited | **yes** |
 | SpEL expressions / default (`${a:b}`) | yes | no |
 | IDE metadata and auto complete | no | yes (with `spring-boot-configuration-processor`) |
-| Appears in `/actuator/configprops` | no | **yes** ([42 Actuator](42_Actuator_Notes.md)) |
+| Appears in `/actuator/configprops` | no | **yes** ([42 Actuator](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/42_Actuator_Notes.md)) |
 
 **In simple words:** instead of fetching settings one by one with `@Value`, you describe them once as a small Java class. Spring fills it from the properties file, checks it (so a bad value stops the app at startup, not at 3 AM), and you inject that one class wherever you need the settings.
 
 ---
 
 <!-- nav -->
-⬅ [42 Spring Boot – Actuator](42_Actuator_Notes.md) · [Index](00_Spring_Boot_Index.md)
+⬅ [42 Spring Boot – Actuator](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/42_Actuator_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md)
 <!-- nav -->

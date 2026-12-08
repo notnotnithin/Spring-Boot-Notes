@@ -1,7 +1,7 @@
 # Spring Boot – Filters vs Interceptors (Spring Boot #18)
 
 <!-- nav -->
-⬅ [17 Spring Boot – Custom Interceptors and Custom Annotations](17_Custom_Interceptors_Notes.md) · [Index](00_Spring_Boot_Index.md) · [19 Spring Boot – HATEOAS RESTful API](19_HATEOAS_Notes.md) ➡
+⬅ [17 Spring Boot – Custom Interceptors and Custom Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [19 Spring Boot – HATEOAS RESTful API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/19_HATEOAS_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1mFhfPQ5NH7kl4hghdw02B-cGe4Eyzosa/view?usp=drive_link. The ordering outputs below were verified by running the code on Spring Boot 3.5.
@@ -34,7 +34,7 @@ Used when we want to intercept the HTTP request and response and add logic **spe
 
 ## 2. Multiple interceptors and their ordering
 
-`preHandle`, `postHandle` and `afterCompletion` were shown in [17 Custom Interceptors](17_Custom_Interceptors_Notes.md). Here is how to add more than one. **If `preHandle` returns `false`, the next interceptors and the controller will not be invoked at all.**
+`preHandle`, `postHandle` and `afterCompletion` were shown in [17 Custom Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md). Here is how to add more than one. **If `preHandle` returns `false`, the next interceptors and the controller will not be invoked at all.**
 
 ```java
 @Configuration
@@ -183,5 +183,5 @@ MyFilter2 completed
 ---
 
 <!-- nav -->
-⬅ [17 Spring Boot – Custom Interceptors and Custom Annotations](17_Custom_Interceptors_Notes.md) · [Index](00_Spring_Boot_Index.md) · [19 Spring Boot – HATEOAS RESTful API](19_HATEOAS_Notes.md) ➡
+⬅ [17 Spring Boot – Custom Interceptors and Custom Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [19 Spring Boot – HATEOAS RESTful API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/19_HATEOAS_Notes.md) ➡
 <!-- nav -->

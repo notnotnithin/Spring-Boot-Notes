@@ -1,10 +1,10 @@
 # Spring Boot – JPA, Part 9: Native Queries and the Criteria API (Spring Boot #30)
 
 <!-- nav -->
-⬅ [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](29_JPA_Part8_Derived_and_JPQL_Notes.md) · [Index](00_Spring_Boot_Index.md) · [31 Spring Boot – JPA, Part 10: Specification API](31_JPA_Part10_Specification_API_Notes.md) ➡
+⬅ [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [31 Spring Boot – JPA, Part 10: Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1mijhERCBLoUFFHfz_ZS1-o2t1EU7qCIo/view?usp=drive_link (main; this single file is titled "JPA Part 9 & 10 (Specification and Criteria API)" and is the source for both this note and [31 Specification API](31_JPA_Part10_Specification_API_Notes.md)), plus the handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The queries below were run on Spring Boot 3.5 with H2.
+Sources: https://drive.google.com/file/d/1mijhERCBLoUFFHfz_ZS1-o2t1EU7qCIo/view?usp=drive_link (main; this single file is titled "JPA Part 9 & 10 (Specification and Criteria API)" and is the source for both this note and [31 Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md)), plus the handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The queries below were run on Spring Boot 3.5 with H2.
 
 ## 1. Native queries
 
@@ -399,12 +399,12 @@ public List<UserDetails> getUserDetailsByPhoneCriteriaAPI(Long phoneNo) {
 | Compile time safety | method names checked at startup | checked at startup | no | partly (fully with the metamodel) |
 | Best for | simple lookups | joins, DTOs, bulk | DB specific features, reporting | **optional filters** (search screens) |
 
-Next: the problem of **repeating predicates** in the Criteria API, solved by the [Specification API](31_JPA_Part10_Specification_API_Notes.md).
+Next: the problem of **repeating predicates** in the Criteria API, solved by the [Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md).
 
 **In simple words:** a native query is raw SQL (powerful, tied to one DB). The Criteria API builds the query with Java method calls, so you can add the `WHERE` conditions only when the user actually filled in that filter, with no string gluing.
 
 ---
 
 <!-- nav -->
-⬅ [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](29_JPA_Part8_Derived_and_JPQL_Notes.md) · [Index](00_Spring_Boot_Index.md) · [31 Spring Boot – JPA, Part 10: Specification API](31_JPA_Part10_Specification_API_Notes.md) ➡
+⬅ [29 Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [31 Spring Boot – JPA, Part 10: Specification API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md) ➡
 <!-- nav -->

@@ -1,14 +1,14 @@
 # Spring Boot – Security, Part 1: Setup and Architecture (Spring Boot #33)
 
 <!-- nav -->
-⬅ [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](32_Attacks_Notes.md) · [Index](00_Spring_Boot_Index.md) · [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](34_Security_Part2_User_Creation_Notes.md) ➡
+⬅ [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/32_Attacks_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1mBC4cBF9CIoEhBEPJMQuNkymocGcvyJ6/view?usp=drive_link (typed notes), handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9), whose architecture diagram and step numbering are used below.
 
 ## 1. Why Spring Security
 
-There are various types of attacks ([32 Attacks](32_Attacks_Notes.md)): CSRF, CORS issues, SQL injection and XSS. To protect our resources from them we need proper:
+There are various types of attacks ([32 Attacks](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/32_Attacks_Notes.md)): CSRF, CORS issues, SQL injection and XSS. To protect our resources from them we need proper:
 
 - **Authentication:** verify **who you are.**
 - **Authorization:** check **what you are allowed to do.**
@@ -17,7 +17,7 @@ That is where **Spring Boot Security** comes into the picture.
 
 ## 2. Architecture of Spring Security
 
-In [18 Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) we saw what filters are and where exactly they fit: the servlet container (Tomcat) runs a **chain of filters** before the `DispatcherServlet`. Spring Security adds **one filter into that chain (the `SecurityFilterChain`)**, and inside it there is a chain of **security filters.**
+In [18 Filters vs Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md) we saw what filters are and where exactly they fit: the servlet container (Tomcat) runs a **chain of filters** before the `DispatcherServlet`. Spring Security adds **one filter into that chain (the `SecurityFilterChain`)**, and inside it there is a chain of **security filters.**
 
 ![Where Spring Security sits](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/33_Security_Part1_Setup_and_Architecture_Notes-01.png)
 
@@ -44,7 +44,7 @@ Each component has **one job:**
 | `PasswordEncoder` | hash and compare passwords |
 | `SecurityContext` | hold who is logged in for the current request |
 
-Statelessness decides **what happens after step 4:** with **form login (stateful)** the `SecurityContext` is saved in the HTTP session and a `JSESSIONID` goes to the client; with **Basic, JWT (stateless)** nothing is saved, the credentials or token come with every request ([35](35_Security_Part3_Form_Based_Authentication_Notes.md), [36](36_Security_Part4_Basic_Authentication_Notes.md), [37](37_Security_Part5_JWT_Basics_Notes.md)).
+Statelessness decides **what happens after step 4:** with **form login (stateful)** the `SecurityContext` is saved in the HTTP session and a `JSESSIONID` goes to the client; with **Basic, JWT (stateless)** nothing is saved, the credentials or token come with every request ([35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md), [36](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md), [37](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md)).
 
 ## 3. Dependencies
 
@@ -78,22 +78,22 @@ If you are setting up a **new** Spring Boot project, go to Spring Initializr (`s
 
 An end to end flow with an example for each **authentication and authorization mechanism:**
 
-1. **Form login** (stateful), see [35](35_Security_Part3_Form_Based_Authentication_Notes.md)
-2. **Basic authentication** (stateless), see [36](36_Security_Part4_Basic_Authentication_Notes.md)
-3. **JWT** (stateless), see [37](37_Security_Part5_JWT_Basics_Notes.md) and [38](38_Security_Part6_JWT_Implementation_Notes.md)
-4. **OAuth2**, see [39](39_Security_Part7_OAuth_and_OIDC_Notes.md) and [40](40_Security_Part8_OAuth_Login_Implementation_Notes.md)
+1. **Form login** (stateful), see [35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md)
+2. **Basic authentication** (stateless), see [36](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md)
+3. **JWT** (stateless), see [37](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md) and [38](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md)
+4. **OAuth2**, see [39](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/39_Security_Part7_OAuth_and_OIDC_Notes.md) and [40](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md)
    - Authorization Code (stateful or stateless)
    - Client Credentials (stateless)
    - Password grant (stateless)
 5. **API key authentication** (stateless)
 6. and so on.
 
-But first the first step of any of them: **users must exist** ([34 User Creation](34_Security_Part2_User_Creation_Notes.md)). And **authorization** (roles and permissions) at the filter level and with annotations: [35](35_Security_Part3_Form_Based_Authentication_Notes.md) and [41 Method Security](41_Security_Part9_Method_Security_Notes.md).
+But first the first step of any of them: **users must exist** ([34 User Creation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md)). And **authorization** (roles and permissions) at the filter level and with annotations: [35](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md) and [41 Method Security](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md).
 
 **In simple words:** a security guard (the filter) asks for your ID, hands it to a manager, who finds the right verifier (the provider) for that kind of ID; the verifier checks it against the register of people (the UserDetailsService, with the password encoder as its lie detector); and the result, "this is Alice, a USER", is pinned on a board (SecurityContext) that every later check reads.
 
 ---
 
 <!-- nav -->
-⬅ [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](32_Attacks_Notes.md) · [Index](00_Spring_Boot_Index.md) · [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](34_Security_Part2_User_Creation_Notes.md) ➡
+⬅ [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/32_Attacks_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Spring Boot – Dynamic Initialized Beans (Spring Boot #8)
 
 <!-- nav -->
-⬅ [07 Spring Boot – Bean Scope](07_Bean_Scope_Notes.md) · [Index](00_Spring_Boot_Index.md) · [09 Spring Boot – @ConditionalOnProperty](09_ConditionalOnProperty_Notes.md) ➡
+⬅ [07 Spring Boot – Bean Scope](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/07_Bean_Scope_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [09 Spring Boot – @ConditionalOnProperty](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/09_ConditionalOnProperty_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1_Hlhchrear_5K_9-nngMqMTQyyUVTH1i/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1I0mxDg8TNkfYasiCcDqSY8pev5gXKliN/view?usp=drive_link.
@@ -50,7 +50,7 @@ public class User {
 UnsatisfiedDependencyException: Error creating bean with name 'user'
 ```
 
-Two beans of the type `Order` exist, Spring cannot choose (see [06 Dependency Injection](06_Dependency_Injection_Notes.md)). `@Primary` would fix it but it is **static**, decided at compile time. Two dynamic solutions follow.
+Two beans of the type `Order` exist, Spring cannot choose (see [06 Dependency Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/06_Dependency_Injection_Notes.md)). `@Primary` would fix it but it is **static**, decided at compile time. Two dynamic solutions follow.
 
 ![Dynamic bean](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/08_Dynamic_initialized_Beans_Notes-01.png)
 
@@ -169,5 +169,5 @@ public Order createOrderBean(@Value("false") boolean isOnlineOrder) {
 ---
 
 <!-- nav -->
-⬅ [07 Spring Boot – Bean Scope](07_Bean_Scope_Notes.md) · [Index](00_Spring_Boot_Index.md) · [09 Spring Boot – @ConditionalOnProperty](09_ConditionalOnProperty_Notes.md) ➡
+⬅ [07 Spring Boot – Bean Scope](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/07_Bean_Scope_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [09 Spring Boot – @ConditionalOnProperty](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/09_ConditionalOnProperty_Notes.md) ➡
 <!-- nav -->

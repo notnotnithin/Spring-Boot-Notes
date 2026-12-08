@@ -1,7 +1,7 @@
 # Spring Boot – @Async, Part 2: Conditions, Transactions, Return Types and Exceptions (Spring Boot #16)
 
 <!-- nav -->
-⬅ [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](15_Async_Annotation_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [17 Spring Boot – Custom Interceptors and Custom Annotations](17_Custom_Interceptors_Notes.md) ➡
+⬅ [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/15_Async_Annotation_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [17 Spring Boot – Custom Interceptors and Custom Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1fRT6PzpZcW2m2ZxvkLB-dAIGAh7QFIFX/view?usp=drive_link. Examples were run on Spring Boot 3.5 and behaved as described.
@@ -10,7 +10,7 @@ Source: https://drive.google.com/file/d/1fRT6PzpZcW2m2ZxvkLB-dAIGAh7QFIFX/view?u
 
 ### 1.1 Call it from a different class
 
-If an `@Async` method is called from **within the same class**, the proxy mechanism is skipped because **internal method calls are NOT intercepted.** (`@Async` is applied through AOP, see [11 AOP](11_AOP_Notes.md).)
+If an `@Async` method is called from **within the same class**, the proxy mechanism is skipped because **internal method calls are NOT intercepted.** (`@Async` is applied through AOP, see [11 AOP](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md).)
 
 ```java
 // Wrong way: both methods in the same class, the proxy gets bypassed
@@ -315,5 +315,5 @@ java.lang.ArithmeticException: / by zero
 ---
 
 <!-- nav -->
-⬅ [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](15_Async_Annotation_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [17 Spring Boot – Custom Interceptors and Custom Annotations](17_Custom_Interceptors_Notes.md) ➡
+⬅ [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/15_Async_Annotation_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [17 Spring Boot – Custom Interceptors and Custom Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md) ➡
 <!-- nav -->

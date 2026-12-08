@@ -1,7 +1,7 @@
 # Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation (Spring Boot #13)
 
 <!-- nav -->
-⬅ [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](12_Transactional_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](14_Transactional_Part3_Notes.md) ➡
+⬅ [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/12_Transactional_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1BhvfTIqMuOBMNDmrtDrLhmrt3X5V9D14/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1cpN5lZTg9fV_k006IHRi0WoHUG48yzOR/view?usp=drive_link. Propagation behaviour was verified by running it on Spring Boot 3.5 with H2.
@@ -333,5 +333,5 @@ Verified: `IllegalTransactionStateException: Existing transaction found for tran
 ---
 
 <!-- nav -->
-⬅ [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](12_Transactional_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](14_Transactional_Part3_Notes.md) ➡
+⬅ [12 Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/12_Transactional_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [14 Spring Boot – @Transactional, Part 3: Isolation Levels and Locking](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md) ➡
 <!-- nav -->

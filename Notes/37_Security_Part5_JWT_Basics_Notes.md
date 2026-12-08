@@ -1,12 +1,12 @@
 # Spring Boot – Security, Part 5: JWT Basics (Spring Boot #37)
 
 <!-- nav -->
-⬅ [36 Spring Boot – Security, Part 4: Basic Authentication](36_Security_Part4_Basic_Authentication_Notes.md) · [Index](00_Spring_Boot_Index.md) · [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](38_Security_Part6_JWT_Implementation_Notes.md) ➡
+⬅ [36 Spring Boot – Security, Part 4: Basic Authentication](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1Rbi5j7aA0JEt_ctzQLwQCUXFxQ0Y04vZ/view?usp=drive_link (main: the "What is JWT" notes), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The token structure and the tampering behaviour were checked by running the JWT code from [38 JWT Implementation](38_Security_Part6_JWT_Implementation_Notes.md).
+Sources: https://drive.google.com/file/d/1Rbi5j7aA0JEt_ctzQLwQCUXFxQ0Y04vZ/view?usp=drive_link (main: the "What is JWT" notes), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The token structure and the tampering behaviour were checked by running the JWT code from [38 JWT Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md).
 
-(The video lists "Part 5 and Part 6, JWT" as two files: this note is the concept part, [38](38_Security_Part6_JWT_Implementation_Notes.md) is the Spring implementation.)
+(The video lists "Part 5 and Part 6, JWT" as two files: this note is the concept part, [38](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md) is the Spring implementation.)
 
 ## 1. What is JWT (JSON Web Token)
 
@@ -43,7 +43,7 @@ Sources: https://drive.google.com/file/d/1Rbi5j7aA0JEt_ctzQLwQCUXFxQ0Y04vZ/view?
 5. The resource server **queries the DB** to check the session (and read the user info).
 6. It sends the response.
 
-**Disadvantage:** every request needs a **DB (or cache) lookup,** and the session store becomes a shared bottleneck in a distributed system ([35 form login disadvantages](35_Security_Part3_Form_Based_Authentication_Notes.md)). JWT removes that lookup.
+**Disadvantage:** every request needs a **DB (or cache) lookup,** and the session store becomes a shared bottleneck in a distributed system ([35 form login disadvantages](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/35_Security_Part3_Form_Based_Authentication_Notes.md)). JWT removes that lookup.
 
 ## 3. JWT structure
 
@@ -134,5 +134,5 @@ curl --location --request GET 'https://examplehost.com:12345/api/resource' \
 ---
 
 <!-- nav -->
-⬅ [36 Spring Boot – Security, Part 4: Basic Authentication](36_Security_Part4_Basic_Authentication_Notes.md) · [Index](00_Spring_Boot_Index.md) · [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](38_Security_Part6_JWT_Implementation_Notes.md) ➡
+⬅ [36 Spring Boot – Security, Part 4: Basic Authentication](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [38 Spring Boot – Security, Part 6: JWT Authentication Implementation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/38_Security_Part6_JWT_Implementation_Notes.md) ➡
 <!-- nav -->

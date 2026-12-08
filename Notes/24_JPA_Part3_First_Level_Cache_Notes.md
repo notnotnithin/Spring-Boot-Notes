@@ -1,7 +1,7 @@
 # Spring Boot – JPA, Part 3: First Level Cache (Spring Boot #24)
 
 <!-- nav -->
-⬅ [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](23_JPA_Part2_Setup_and_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [25 Spring Boot – JPA, Part 4: Second Level Cache](25_JPA_Part4_Second_Level_Cache_Notes.md) ➡
+⬅ [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/23_JPA_Part2_Setup_and_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [25 Spring Boot – JPA, Part 4: Second Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/25_JPA_Part4_Second_Level_Cache_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1u-sdAh3GYkuLtwIzcNAVFfudqxUhZrTB/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1q3SnpHRPu3DWsiKS-T8DAhNJjYjaJTD1/view?usp=drive_link. The statement counts below were measured by running the code.
@@ -192,5 +192,5 @@ A **second HTTP request** gets a **new `EntityManager`** and an empty first leve
 ---
 
 <!-- nav -->
-⬅ [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](23_JPA_Part2_Setup_and_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [25 Spring Boot – JPA, Part 4: Second Level Cache](25_JPA_Part4_Second_Level_Cache_Notes.md) ➡
+⬅ [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/23_JPA_Part2_Setup_and_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [25 Spring Boot – JPA, Part 4: Second Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/25_JPA_Part4_Second_Level_Cache_Notes.md) ➡
 <!-- nav -->

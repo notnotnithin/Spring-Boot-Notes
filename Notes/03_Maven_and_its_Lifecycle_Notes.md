@@ -1,7 +1,7 @@
 # Spring Boot – Maven and its Lifecycle (Spring Boot #3)
 
 <!-- nav -->
-⬅ [02 Spring Boot – Project Setup and Layered Architecture](02_Setup_and_Layered_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [04 Spring Boot – Web Annotations](04_Annotations_Notes.md) ➡
+⬅ [02 Spring Boot – Project Setup and Layered Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/02_Setup_and_Layered_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [04 Spring Boot – Web Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/04_Annotations_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/11bGdZiUqQy54wB8p8RjMZDzV_7VwzFn9/view?usp=drive_link
@@ -203,5 +203,5 @@ Dependency lookup order: **local, then remote/central.** Once downloaded, it sta
 ---
 
 <!-- nav -->
-⬅ [02 Spring Boot – Project Setup and Layered Architecture](02_Setup_and_Layered_Architecture_Notes.md) · [Index](00_Spring_Boot_Index.md) · [04 Spring Boot – Web Annotations](04_Annotations_Notes.md) ➡
+⬅ [02 Spring Boot – Project Setup and Layered Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/02_Setup_and_Layered_Architecture_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [04 Spring Boot – Web Annotations](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/04_Annotations_Notes.md) ➡
 <!-- nav -->

@@ -1,7 +1,7 @@
 # Spring Boot – @Transactional, Part 3: Isolation Levels and Locking (Spring Boot #14)
 
 <!-- nav -->
-⬅ [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](13_Transactional_Part2_Notes.md) · [Index](00_Spring_Boot_Index.md) · [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](15_Async_Annotation_Part1_Notes.md) ➡
+⬅ [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/15_Async_Annotation_Part1_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1gfLeLaRGyMpHLQ0B0voMirl2hGtmFqmM/view?usp=sharing (typed notes), handwritten version https://drive.google.com/file/d/1Ui4YIUhaFRuHyq600JfqDD1R5O4ZnjTq/view?usp=drive_link.
@@ -129,7 +129,7 @@ public List<Car> findAllCars() { ... }
 @Transactional(noRollbackFor = SomeBusinessException.class)
 ```
 
-- **Rollback rules:** by default only unchecked exceptions roll back (see [12 Part 1](12_Transactional_Part1_Notes.md)).
+- **Rollback rules:** by default only unchecked exceptions roll back (see [12 Part 1](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/12_Transactional_Part1_Notes.md)).
 
 ## 5. Summary
 
@@ -149,5 +149,5 @@ public List<Car> findAllCars() { ... }
 ---
 
 <!-- nav -->
-⬅ [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](13_Transactional_Part2_Notes.md) · [Index](00_Spring_Boot_Index.md) · [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](15_Async_Annotation_Part1_Notes.md) ➡
+⬅ [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [15 Spring Boot – @Async, Part 1: Thread Pools and Executors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/15_Async_Annotation_Part1_Notes.md) ➡
 <!-- nav -->

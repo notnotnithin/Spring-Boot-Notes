@@ -1,7 +1,7 @@
 # Spring Boot – Actuator (Spring Boot #42)
 
 <!-- nav -->
-⬅ [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](41_Security_Part9_Method_Security_Notes.md) · [Index](00_Spring_Boot_Index.md) · [43 Spring Boot – @ConfigurationProperties](43_ConfigurationProperties_Notes.md) ➡
+⬅ [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [43 Spring Boot – @ConfigurationProperties](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/43_ConfigurationProperties_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1cwQnr2E24hQlt9x-3yo5QiNb9wmk3Ldy/view?usp=drive_link (sample API keys are left out of these notes). Everything below was run on Spring Boot 3.5 (the responses quoted are from that run).
@@ -194,7 +194,7 @@ management.endpoint.heapdump.access=unrestricted
 
 ## 4. Securing the Actuator endpoints
 
-We have covered Spring Security in depth ([33](33_Security_Part1_Setup_and_Architecture_Notes.md) to [41](41_Security_Part9_Method_Security_Notes.md)). The Actuator is just another set of URLs, so the security configuration applies:
+We have covered Spring Security in depth ([33](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md) to [41](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md)). The Actuator is just another set of URLs, so the security configuration applies:
 
 ```xml
 <dependency>
@@ -297,7 +297,7 @@ Verified calls:
 | `POST /manage/my-custom-stats` | `refreshed` |
 | `DELETE /manage/my-custom-stats/key1` | `reset done for key : key1` |
 
-For **POST and DELETE operations authentication is required** when security is on; with CSRF enabled you also need the CSRF token, so the stateless Basic setup of [36](36_Security_Part4_Basic_Authentication_Notes.md) disables it:
+For **POST and DELETE operations authentication is required** when security is on; with CSRF enabled you also need the CSRF token, so the stateless Basic setup of [36](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md) disables it:
 
 ```java
 http.authorizeHttpRequests(auth -> auth.anyRequest().authenticated())
@@ -347,5 +347,5 @@ All the metrics of Spring Boot Actuator are automatically pushed to Datadog. (Ne
 ---
 
 <!-- nav -->
-⬅ [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](41_Security_Part9_Method_Security_Notes.md) · [Index](00_Spring_Boot_Index.md) · [43 Spring Boot – @ConfigurationProperties](43_ConfigurationProperties_Notes.md) ➡
+⬅ [41 Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/41_Security_Part9_Method_Security_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [43 Spring Boot – @ConfigurationProperties](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/43_ConfigurationProperties_Notes.md) ➡
 <!-- nav -->

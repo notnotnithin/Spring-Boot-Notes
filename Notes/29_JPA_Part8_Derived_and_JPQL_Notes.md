@@ -1,7 +1,7 @@
 # Spring Boot – JPA, Part 8: Derived Queries, JPQL, N+1 Problem (Spring Boot #29)
 
 <!-- nav -->
-⬅ [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](28_JPA_Part7_One_to_Many_Notes.md) · [Index](00_Spring_Boot_Index.md) · [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](30_JPA_Part9_Native_and_Criteria_API_Notes.md) ➡
+⬅ [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1_WfPVCjo2xmaw0ZKhdzEKMfWM9eKdQ30/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). Everything in this note was run on Spring Boot 3.5 with H2 and behaved as described (query counts were measured with Hibernate statistics).
@@ -442,5 +442,5 @@ Spring Data binds a repository method to a named query called `<EntityName>.<met
 ---
 
 <!-- nav -->
-⬅ [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](28_JPA_Part7_One_to_Many_Notes.md) · [Index](00_Spring_Boot_Index.md) · [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](30_JPA_Part9_Native_and_Criteria_API_Notes.md) ➡
+⬅ [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md) ➡
 <!-- nav -->

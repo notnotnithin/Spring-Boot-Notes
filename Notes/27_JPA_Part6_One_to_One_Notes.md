@@ -1,15 +1,15 @@
 # Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch (Spring Boot #27)
 
 <!-- nav -->
-⬅ [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](26_JPA_Part5_DTO_to_Table_Notes.md) · [Index](00_Spring_Boot_Index.md) · [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](28_JPA_Part7_One_to_Many_Notes.md) ➡
+⬅ [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/26_JPA_Part5_DTO_to_Table_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1Vss45B7tJUKZCOGjirGR_gld56QYO6eL/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The generated table structures, cascade behaviour and the lazy loading JSON failure below were run on Spring Boot 3.5 with H2.
 
-Prerequisite: [26 JPA Part 5](26_JPA_Part5_DTO_to_Table_Notes.md). An **association** tells JPA how two entities (two tables) are related:
+Prerequisite: [26 JPA Part 5](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/26_JPA_Part5_DTO_to_Table_Notes.md). An **association** tells JPA how two entities (two tables) are related:
 
 - **One-to-One:** `@OneToOne`, unidirectional and bidirectional (this part)
-- **One-to-Many:** `@OneToMany` with `mappedBy` and `cascade` ([28 Part 7](28_JPA_Part7_One_to_Many_Notes.md))
+- **One-to-Many:** `@OneToMany` with `mappedBy` and `cascade` ([28 Part 7](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md))
 - **Many-to-One:** `@ManyToOne`
 - **Many-to-Many:** `@ManyToMany` with join tables
 - Unidirectional vs bidirectional mappings, **cascading operations** (`CascadeType` options), **orphan removal** and **fetch types** (eager vs lazy loading)
@@ -463,5 +463,5 @@ public class UserAddress { ... }
 ---
 
 <!-- nav -->
-⬅ [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](26_JPA_Part5_DTO_to_Table_Notes.md) · [Index](00_Spring_Boot_Index.md) · [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](28_JPA_Part7_One_to_Many_Notes.md) ➡
+⬅ [26 Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/26_JPA_Part5_DTO_to_Table_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [28 Spring Boot – JPA, Part 7: One-to-Many, Many-to-One and Many-to-Many](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md) ➡
 <!-- nav -->

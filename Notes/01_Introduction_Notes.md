@@ -1,7 +1,7 @@
 # Spring Boot – Introduction: Servlets, Spring, Spring MVC and Spring Boot (Spring Boot #1)
 
 <!-- nav -->
-[Index](00_Spring_Boot_Index.md) · [02 Spring Boot – Project Setup and Layered Architecture](02_Setup_and_Layered_Architecture_Notes.md) ➡
+[Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [02 Spring Boot – Project Setup and Layered Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/02_Setup_and_Layered_Architecture_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1J-RxhAg6gQXthbfcB2HOYIwOIt3qcji2/view?usp=drive_link
@@ -362,5 +362,5 @@ Hello from concept and coding
 ---
 
 <!-- nav -->
-[Index](00_Spring_Boot_Index.md) · [02 Spring Boot – Project Setup and Layered Architecture](02_Setup_and_Layered_Architecture_Notes.md) ➡
+[Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [02 Spring Boot – Project Setup and Layered Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/02_Setup_and_Layered_Architecture_Notes.md) ➡
 <!-- nav -->

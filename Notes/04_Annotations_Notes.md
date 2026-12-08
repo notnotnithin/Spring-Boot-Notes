@@ -1,7 +1,7 @@
 # Spring Boot – Web Annotations (Spring Boot #4)
 
 <!-- nav -->
-⬅ [03 Spring Boot – Maven and its Lifecycle](03_Maven_and_its_Lifecycle_Notes.md) · [Index](00_Spring_Boot_Index.md) · [05 Spring Boot – Bean and its Lifecycle](05_Bean_and_its_Lifecycle_Notes.md) ➡
+⬅ [03 Spring Boot – Maven and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/03_Maven_and_its_Lifecycle_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [05 Spring Boot – Bean and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/05_Bean_and_its_Lifecycle_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1YrkztBBsuf7vq--0npU_KG931RlCEjLx/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1xWhI8B3t9vX1ya5nPelg4jnIXd8VeosO/view?usp=drive_link.
@@ -207,7 +207,7 @@ public class SampleController {
 }
 ```
 
-(More on this in [20 Response Entity and Response Codes](20_Response_Entity_and_Response_Codes_Notes.md).)
+(More on this in [20 Response Entity and Response Codes](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/20_Response_Entity_and_Response_Codes_Notes.md).)
 
 ## 9. Summary
 
@@ -227,5 +227,5 @@ public class SampleController {
 ---
 
 <!-- nav -->
-⬅ [03 Spring Boot – Maven and its Lifecycle](03_Maven_and_its_Lifecycle_Notes.md) · [Index](00_Spring_Boot_Index.md) · [05 Spring Boot – Bean and its Lifecycle](05_Bean_and_its_Lifecycle_Notes.md) ➡
+⬅ [03 Spring Boot – Maven and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/03_Maven_and_its_Lifecycle_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [05 Spring Boot – Bean and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/05_Bean_and_its_Lifecycle_Notes.md) ➡
 <!-- nav -->

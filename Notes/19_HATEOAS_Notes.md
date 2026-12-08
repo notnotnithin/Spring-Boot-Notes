@@ -1,7 +1,7 @@
 # Spring Boot – HATEOAS RESTful API (Spring Boot #19)
 
 <!-- nav -->
-⬅ [18 Spring Boot – Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) · [Index](00_Spring_Boot_Index.md) · [20 Spring Boot – ResponseEntity and Response Codes](20_Response_Entity_and_Response_Codes_Notes.md) ➡
+⬅ [18 Spring Boot – Filters vs Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [20 Spring Boot – ResponseEntity and Response Codes](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/20_Response_Entity_and_Response_Codes_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1Q2hAaaO3n-xKk6zR2VMf_ob_VGwHB24V/view?usp=drive_link
@@ -227,5 +227,5 @@ Spring HATEOAS also ships `RepresentationModel`, `EntityModel` and `CollectionMo
 ---
 
 <!-- nav -->
-⬅ [18 Spring Boot – Filters vs Interceptors](18_Filters_vs_Interceptors_Notes.md) · [Index](00_Spring_Boot_Index.md) · [20 Spring Boot – ResponseEntity and Response Codes](20_Response_Entity_and_Response_Codes_Notes.md) ➡
+⬅ [18 Spring Boot – Filters vs Interceptors](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [20 Spring Boot – ResponseEntity and Response Codes](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/20_Response_Entity_and_Response_Codes_Notes.md) ➡
 <!-- nav -->

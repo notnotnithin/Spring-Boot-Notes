@@ -1,7 +1,7 @@
 # Spring Boot – JPA, Part 5: Mapping Classes to Tables (DTO to Table) (Spring Boot #26)
 
 <!-- nav -->
-⬅ [25 Spring Boot – JPA, Part 4: Second Level Cache](25_JPA_Part4_Second_Level_Cache_Notes.md) · [Index](00_Spring_Boot_Index.md) · [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](27_JPA_Part6_One_to_One_Notes.md) ➡
+⬅ [25 Spring Boot – JPA, Part 4: Second Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/25_JPA_Part4_Second_Level_Cache_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1JHs1Q3oLwfcVogOFiAbWdJzQauGCcCpY/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1q3SnpHRPu3DWsiKS-T8DAhNJjYjaJTD1/view?usp=drive_link. The composite key and sequence examples were run on Spring Boot 3.5 with H2.
@@ -343,13 +343,13 @@ The `@TableGenerator` annotation is used, but it is **very inefficient:**
 
 ## 4. What comes next
 
-- **Part 6:** association types in JPA: One-to-One (`@OneToOne`, unidirectional and bidirectional), One-to-Many (`@OneToMany` with `mappedBy` and `cascade`), Many-to-One (`@ManyToOne`), Many-to-Many (`@ManyToMany` with join tables); unidirectional vs bidirectional mappings; cascading operations (`CascadeType` options); orphan removal and fetch types (eager vs lazy loading). See [27 JPA Part 6](27_JPA_Part6_One_to_One_Notes.md) and [28 JPA Part 7](28_JPA_Part7_One_to_Many_Notes.md).
-- **Part 7 onwards:** custom queries, criteria queries, pagination and sorting ([29](29_JPA_Part8_Derived_and_JPQL_Notes.md), [30](30_JPA_Part9_Native_and_Criteria_API_Notes.md), [31](31_JPA_Part10_Specification_API_Notes.md)).
+- **Part 6:** association types in JPA: One-to-One (`@OneToOne`, unidirectional and bidirectional), One-to-Many (`@OneToMany` with `mappedBy` and `cascade`), Many-to-One (`@ManyToOne`), Many-to-Many (`@ManyToMany` with join tables); unidirectional vs bidirectional mappings; cascading operations (`CascadeType` options); orphan removal and fetch types (eager vs lazy loading). See [27 JPA Part 6](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) and [28 JPA Part 7](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/28_JPA_Part7_One_to_Many_Notes.md).
+- **Part 7 onwards:** custom queries, criteria queries, pagination and sorting ([29](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/29_JPA_Part8_Derived_and_JPQL_Notes.md), [30](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md), [31](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/31_JPA_Part10_Specification_API_Notes.md)).
 
 **In simple words:** `@Table` and `@Column` tell Hibernate what to call things, `@Id` says which column identifies a row, `@GeneratedValue` says who makes the ids, and `ddl-auto` says whether Hibernate may build or change the tables for you.
 
 ---
 
 <!-- nav -->
-⬅ [25 Spring Boot – JPA, Part 4: Second Level Cache](25_JPA_Part4_Second_Level_Cache_Notes.md) · [Index](00_Spring_Boot_Index.md) · [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](27_JPA_Part6_One_to_One_Notes.md) ➡
+⬅ [25 Spring Boot – JPA, Part 4: Second Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/25_JPA_Part4_Second_Level_Cache_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [27 Spring Boot – JPA, Part 6: Association Types, One-to-One, Cascade and Fetch](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/27_JPA_Part6_One_to_One_Notes.md) ➡
 <!-- nav -->

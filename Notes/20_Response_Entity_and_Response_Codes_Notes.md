@@ -1,7 +1,7 @@
 # Spring Boot – ResponseEntity and Response Codes (Spring Boot #20)
 
 <!-- nav -->
-⬅ [19 Spring Boot – HATEOAS RESTful API](19_HATEOAS_Notes.md) · [Index](00_Spring_Boot_Index.md) · [21 Spring Boot – Exception Handling](21_Exception_Handling_Notes.md) ➡
+⬅ [19 Spring Boot – HATEOAS RESTful API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/19_HATEOAS_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [21 Spring Boot – Exception Handling](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/21_Exception_Handling_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/14R3BOVfHs2rP9wyPKVAk9WcEaksVZnI5/view?usp=drive_link
@@ -200,12 +200,12 @@ public ResponseEntity<User> get(@PathVariable Long id) {
 }
 ```
 
-Shortcuts: `ResponseEntity.ok()`, `.created(uri)`, `.accepted()`, `.noContent()`, `.badRequest()`, `.notFound()`, `.status(HttpStatus.XXX)`. For error handling in one place, see [21 Exception Handling](21_Exception_Handling_Notes.md).
+Shortcuts: `ResponseEntity.ok()`, `.created(uri)`, `.accepted()`, `.noContent()`, `.badRequest()`, `.notFound()`, `.status(HttpStatus.XXX)`. For error handling in one place, see [21 Exception Handling](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/21_Exception_Handling_Notes.md).
 
 **In simple words:** the status code is the one-word answer ("done", "created", "you did it wrong", "we broke"), the headers are the envelope details and the body is the letter. `ResponseEntity` lets you fill all three.
 
 ---
 
 <!-- nav -->
-⬅ [19 Spring Boot – HATEOAS RESTful API](19_HATEOAS_Notes.md) · [Index](00_Spring_Boot_Index.md) · [21 Spring Boot – Exception Handling](21_Exception_Handling_Notes.md) ➡
+⬅ [19 Spring Boot – HATEOAS RESTful API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/19_HATEOAS_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [21 Spring Boot – Exception Handling](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/21_Exception_Handling_Notes.md) ➡
 <!-- nav -->

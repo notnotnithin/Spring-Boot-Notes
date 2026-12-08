@@ -1,12 +1,12 @@
 # Spring Boot – JPA, Part 2: Setup and JPA Architecture (Spring Boot #23)
 
 <!-- nav -->
-⬅ [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](22_JPA_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [24 Spring Boot – JPA, Part 3: First Level Cache](24_JPA_Part3_First_Level_Cache_Notes.md) ➡
+⬅ [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/22_JPA_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [24 Spring Boot – JPA, Part 3: First Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/24_JPA_Part3_First_Level_Cache_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1BlVZJak3YDyYQ63pvhaF5C4LqRoZDCQM/view?usp=drive_link (typed notes), handwritten notes https://drive.google.com/file/d/1q3SnpHRPu3DWsiKS-T8DAhNJjYjaJTD1/view?usp=drive_link (covering JPA Parts 2 to 5). The behaviour shown here was run on Spring Boot 3.5 with H2.
 
-Prerequisite: [22 JPA Part 1: JDBC and JdbcTemplate](22_JPA_Part1_Notes.md).
+Prerequisite: [22 JPA Part 1: JDBC and JdbcTemplate](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/22_JPA_Part1_Notes.md).
 
 ## 1. ORM
 
@@ -225,7 +225,7 @@ In the persistence unit we specified the `transaction-type`, either:
 - **`RESOURCE_LOCAL`** (default): the transaction manager manages transactions for **1 DB.**
 - **`JTA`** (Java Transaction API): the transaction manager can manage a transaction that **spans multiple DBs** (needs things like XA data sources and two phase commit, a separate topic).
 
-During startup, after the `EntityManagerFactory` is created, the **transaction manager object is created based on that type** (see [13 Transactional Part 2](13_Transactional_Part2_Notes.md): `JpaTransactionManager` is an implementation of `PlatformTransactionManager` and finds the factory from the bean factory).
+During startup, after the `EntityManagerFactory` is created, the **transaction manager object is created based on that type** (see [13 Transactional Part 2](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md): `JpaTransactionManager` is an implementation of `PlatformTransactionManager` and finds the factory from the bean factory).
 
 Creating it manually (use case 1, one DB):
 
@@ -353,5 +353,5 @@ Transitions: `New --persist()--> Managed`; `Managed --detach()/close()--> Detach
 ---
 
 <!-- nav -->
-⬅ [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](22_JPA_Part1_Notes.md) · [Index](00_Spring_Boot_Index.md) · [24 Spring Boot – JPA, Part 3: First Level Cache](24_JPA_Part3_First_Level_Cache_Notes.md) ➡
+⬅ [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/22_JPA_Part1_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [24 Spring Boot – JPA, Part 3: First Level Cache](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/24_JPA_Part3_First_Level_Cache_Notes.md) ➡
 <!-- nav -->

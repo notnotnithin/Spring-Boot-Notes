@@ -1,7 +1,7 @@
 # Spring Boot – Exception Handling (Spring Boot #21)
 
 <!-- nav -->
-⬅ [20 Spring Boot – ResponseEntity and Response Codes](20_Response_Entity_and_Response_Codes_Notes.md) · [Index](00_Spring_Boot_Index.md) · [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](22_JPA_Part1_Notes.md) ➡
+⬅ [20 Spring Boot – ResponseEntity and Response Codes](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/20_Response_Entity_and_Response_Codes_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/22_JPA_Part1_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1TczdAMC2Lcj8ZP6ecS9ruLneEAuIzf-v/view?usp=drive_link (main, the full typed notes), plus the handwritten version https://drive.google.com/file/d/1JgtoXbqSdqMYvNbAh-ygaMs0h6m5TRPl/view?usp=drive_link. Every behaviour below was run on Spring Boot 3.5 and matched.
@@ -404,5 +404,5 @@ Handles **Spring framework related exceptions only**, like `HttpRequestMethodNot
 ---
 
 <!-- nav -->
-⬅ [20 Spring Boot – ResponseEntity and Response Codes](20_Response_Entity_and_Response_Codes_Notes.md) · [Index](00_Spring_Boot_Index.md) · [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](22_JPA_Part1_Notes.md) ➡
+⬅ [20 Spring Boot – ResponseEntity and Response Codes](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/20_Response_Entity_and_Response_Codes_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [22 Spring Boot – JPA, Part 1: JDBC and JdbcTemplate](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/22_JPA_Part1_Notes.md) ➡
 <!-- nav -->

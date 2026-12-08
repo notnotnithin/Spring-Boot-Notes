@@ -1,7 +1,7 @@
 # Spring Boot – Security, Part 9: Role Based Authorization with Annotations (Method Security) (Spring Boot #41)
 
 <!-- nav -->
-⬅ [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](40_Security_Part8_OAuth_Login_Implementation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [42 Spring Boot – Actuator](42_Actuator_Notes.md) ➡
+⬅ [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [42 Spring Boot – Actuator](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/42_Actuator_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1ip1EDOlGBGJWtD1wGHro1P7OLbnhXIPR/view?usp=drive_link (typed notes), handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). The `@PreAuthorize` / `@PostAuthorize` examples were run on Spring Boot 3.5 and returned the statuses shown.
@@ -32,7 +32,7 @@ But in **large scale applications,** where we might have **100s of APIs,** manag
 
 ## 1. Create users with a role and fine grained permissions
 
-(Dynamic users, as seen in [34](34_Security_Part2_User_Creation_Notes.md).) A user has **1 role** like `ROLE_ADMIN`, `ROLE_USER`, but can have **many permissions** like `ORDER_READ`, `SALES_DELETE` (more granular):
+(Dynamic users, as seen in [34](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md).) A user has **1 role** like `ROLE_ADMIN`, `ROLE_USER`, but can have **many permissions** like `ORDER_READ`, `SALES_DELETE` (more granular):
 
 ```java
 @Entity
@@ -247,7 +247,7 @@ So both only look into the user's **set of `GrantedAuthority` strings;** a role 
 
 ## 4. How does it run before the controller method?
 
-**Because of interceptors.** The **`@PreAuthorize`** annotation is intercepted by **`AuthorizationManagerBeforeMethodInterceptor`** (it is AOP, see [11 AOP](11_AOP_Notes.md); what interceptors are and how they differ from filters is in [17](17_Custom_Interceptors_Notes.md) and [18](18_Filters_vs_Interceptors_Notes.md)).
+**Because of interceptors.** The **`@PreAuthorize`** annotation is intercepted by **`AuthorizationManagerBeforeMethodInterceptor`** (it is AOP, see [11 AOP](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md); what interceptors are and how they differ from filters is in [17](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/17_Custom_Interceptors_Notes.md) and [18](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/18_Filters_vs_Interceptors_Notes.md)).
 
 ![Method security flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/41_Security_Part9_Method_Security_Notes-01.png)
 
@@ -347,5 +347,5 @@ They combine well: coarse URL rules in the filter chain, fine grained rules by a
 ---
 
 <!-- nav -->
-⬅ [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](40_Security_Part8_OAuth_Login_Implementation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [42 Spring Boot – Actuator](42_Actuator_Notes.md) ➡
+⬅ [40 Spring Boot – Security, Part 8: OAuth2 Login Implementation, Stateful and Stateless](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/40_Security_Part8_OAuth_Login_Implementation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [42 Spring Boot – Actuator](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/42_Actuator_Notes.md) ➡
 <!-- nav -->

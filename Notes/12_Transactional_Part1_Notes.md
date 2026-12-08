@@ -1,7 +1,7 @@
 # Spring Boot – @Transactional, Part 1: Why Transactions and How @Transactional Works (Spring Boot #12)
 
 <!-- nav -->
-⬅ [11 Spring Boot – AOP (Aspect Oriented Programming)](11_AOP_Notes.md) · [Index](00_Spring_Boot_Index.md) · [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](13_Transactional_Part2_Notes.md) ➡
+⬅ [11 Spring Boot – AOP (Aspect Oriented Programming)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/19zlghPGjkqcoF0hmIZlXsUdozTA5tfkl/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/194qNz7zM-QKN07mGjePwPNBiezXipQKx/view?usp=drive_link. The behaviour described in Parts 1 to 3 was checked by running it on Spring Boot 3.5 with H2.
@@ -105,7 +105,7 @@ public class CarService {
 
 ## 3. How `@Transactional` works internally: AOP
 
-Transaction management in Spring Boot **uses AOP** (see [11 AOP](11_AOP_Notes.md)):
+Transaction management in Spring Boot **uses AOP** (see [11 AOP](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md)):
 
 1. It uses a **pointcut expression** to find the methods or classes which have `@Transactional`, like `@within(org.springframework.transaction.annotation.Transactional)` (and `@annotation(...)` for methods).
 2. Once the pointcut matches, an **`Around` type advice** runs. The advice **invokes the `invokeWithinTransaction` method** present in the **`TransactionInterceptor`** class. It executes before and after the join point.
@@ -165,13 +165,13 @@ BEGIN TRANSACTION
 
 ## 4. What we will see next
 
-- Transaction context and **Transaction Manager**: programmatic and declarative ([13 Part 2](13_Transactional_Part2_Notes.md))
-- **Propagation:** REQUIRED, REQUIRES_NEW, SUPPORTS, NOT_SUPPORTED, MANDATORY, NEVER ([13 Part 2](13_Transactional_Part2_Notes.md))
-- **Isolation level:** READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE ([14 Part 3](14_Transactional_Part3_Notes.md))
-- Transaction timeout and read only transactions (covered briefly at the end of [14 Part 3](14_Transactional_Part3_Notes.md))
+- Transaction context and **Transaction Manager**: programmatic and declarative ([13 Part 2](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md))
+- **Propagation:** REQUIRED, REQUIRES_NEW, SUPPORTS, NOT_SUPPORTED, MANDATORY, NEVER ([13 Part 2](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md))
+- **Isolation level:** READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE ([14 Part 3](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md))
+- Transaction timeout and read only transactions (covered briefly at the end of [14 Part 3](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/14_Transactional_Part3_Notes.md))
 
 ---
 
 <!-- nav -->
-⬅ [11 Spring Boot – AOP (Aspect Oriented Programming)](11_AOP_Notes.md) · [Index](00_Spring_Boot_Index.md) · [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](13_Transactional_Part2_Notes.md) ➡
+⬅ [11 Spring Boot – AOP (Aspect Oriented Programming)](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/11_AOP_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [13 Spring Boot – @Transactional, Part 2: Transaction Managers and Propagation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/13_Transactional_Part2_Notes.md) ➡
 <!-- nav -->

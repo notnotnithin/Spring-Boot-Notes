@@ -1,12 +1,12 @@
 # Spring Boot – JPA, Part 10: Specification API (Spring Boot #31)
 
 <!-- nav -->
-⬅ [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](30_JPA_Part9_Native_and_Criteria_API_Notes.md) · [Index](00_Spring_Boot_Index.md) · [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](32_Attacks_Notes.md) ➡
+⬅ [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/32_Attacks_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1mijhERCBLoUFFHfz_ZS1-o2t1EU7qCIo/view?usp=drive_link (the same single Drive file as [30 Native and Criteria API](30_JPA_Part9_Native_and_Criteria_API_Notes.md), titled "JPA Part 9 & 10 (Specification and Criteria API)"; the last third of it is this part), plus the handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The Specification examples were run on Spring Boot 3.5 with H2.
+Sources: https://drive.google.com/file/d/1mijhERCBLoUFFHfz_ZS1-o2t1EU7qCIo/view?usp=drive_link (the same single Drive file as [30 Native and Criteria API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md), titled "JPA Part 9 & 10 (Specification and Criteria API)"; the last third of it is this part), plus the handwritten notes https://drive.google.com/file/d/1iZW9GWDyQH_64vq3syuWkkx7xtBkFkmZ/view?usp=drive_link (covering JPA Parts 6 to 10). The Specification examples were run on Spring Boot 3.5 with H2.
 
-The **Specification API** is built on top of the Criteria API ([30](30_JPA_Part9_Native_and_Criteria_API_Notes.md)). It solves two problems of the Criteria API.
+The **Specification API** is built on top of the Criteria API ([30](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md)). It solves two problems of the Criteria API.
 
 ## 1. Problem 1: code duplication
 
@@ -268,5 +268,5 @@ return userDetailsRepository.findAll(spec, PageRequest.of(0, 20, Sort.by("name")
 ---
 
 <!-- nav -->
-⬅ [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](30_JPA_Part9_Native_and_Criteria_API_Notes.md) · [Index](00_Spring_Boot_Index.md) · [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](32_Attacks_Notes.md) ➡
+⬅ [30 Spring Boot – JPA, Part 9: Native Queries and the Criteria API](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/30_JPA_Part9_Native_and_Criteria_API_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [32 Spring Boot – Common Web Attacks: CSRF, XSS, CORS, SQL Injection](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/32_Attacks_Notes.md) ➡
 <!-- nav -->

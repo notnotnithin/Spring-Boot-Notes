@@ -1,7 +1,7 @@
 # Spring Boot – JPA, Part 1: JDBC and JdbcTemplate (Spring Boot #22)
 
 <!-- nav -->
-⬅ [21 Spring Boot – Exception Handling](21_Exception_Handling_Notes.md) · [Index](00_Spring_Boot_Index.md) · [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](23_JPA_Part2_Setup_and_Architecture_Notes.md) ➡
+⬅ [21 Spring Boot – Exception Handling](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/21_Exception_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/23_JPA_Part2_Setup_and_Architecture_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1z_wfjk6BFfHXl7pUVXlmTpJXBO-1mbqm/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/19wKUSN1C1pLDMxDLPiP7NR3NQMmylmFP/view?usp=drive_link. The `JdbcTemplate` examples were run on H2 and gave the results shown.
@@ -330,5 +330,5 @@ You still write **SQL by hand**, **map every column** to a field yourself, and t
 ---
 
 <!-- nav -->
-⬅ [21 Spring Boot – Exception Handling](21_Exception_Handling_Notes.md) · [Index](00_Spring_Boot_Index.md) · [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](23_JPA_Part2_Setup_and_Architecture_Notes.md) ➡
+⬅ [21 Spring Boot – Exception Handling](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/21_Exception_Handling_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [23 Spring Boot – JPA, Part 2: Setup and JPA Architecture](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/23_JPA_Part2_Setup_and_Architecture_Notes.md) ➡
 <!-- nav -->

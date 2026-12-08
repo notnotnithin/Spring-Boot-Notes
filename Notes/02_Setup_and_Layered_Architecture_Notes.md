@@ -1,7 +1,7 @@
 # Spring Boot – Project Setup and Layered Architecture (Spring Boot #2)
 
 <!-- nav -->
-⬅ [01 Spring Boot – Introduction: Servlets, Spring, Spring MVC and Spring Boot](01_Introduction_Notes.md) · [Index](00_Spring_Boot_Index.md) · [03 Spring Boot – Maven and its Lifecycle](03_Maven_and_its_Lifecycle_Notes.md) ➡
+⬅ [01 Spring Boot – Introduction: Servlets, Spring, Spring MVC and Spring Boot](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/01_Introduction_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [03 Spring Boot – Maven and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/03_Maven_and_its_Lifecycle_Notes.md) ➡
 <!-- nav -->
 
 Source: https://drive.google.com/file/d/1R4N4COx9zqW733io4mL5NSZtlQGOvLJo/view?usp=drive_link
@@ -25,7 +25,7 @@ Source: https://drive.google.com/file/d/1R4N4COx9zqW733io4mL5NSZtlQGOvLJo/view?u
 | Java | 17 |
 | Dependencies | **Spring Web** (build web applications including RESTful APIs using Spring MVC; uses Apache Tomcat as the default embedded container) |
 
-3. **Generate**, unzip, and open the project in the IDE. It is a ready Maven project with a `pom.xml` and an application class with `@SpringBootApplication` (see [01 Introduction](01_Introduction_Notes.md)).
+3. **Generate**, unzip, and open the project in the IDE. It is a ready Maven project with a `pom.xml` and an application class with `@SpringBootApplication` (see [01 Introduction](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/01_Introduction_Notes.md)).
 
 **In simple words:** Spring Initializr is a form that writes the project skeleton and the `pom.xml` for you.
 
@@ -131,5 +131,5 @@ The flow is always `Client -> Controller -> Service -> Repository -> DB` and bac
 ---
 
 <!-- nav -->
-⬅ [01 Spring Boot – Introduction: Servlets, Spring, Spring MVC and Spring Boot](01_Introduction_Notes.md) · [Index](00_Spring_Boot_Index.md) · [03 Spring Boot – Maven and its Lifecycle](03_Maven_and_its_Lifecycle_Notes.md) ➡
+⬅ [01 Spring Boot – Introduction: Servlets, Spring, Spring MVC and Spring Boot](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/01_Introduction_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [03 Spring Boot – Maven and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/03_Maven_and_its_Lifecycle_Notes.md) ➡
 <!-- nav -->

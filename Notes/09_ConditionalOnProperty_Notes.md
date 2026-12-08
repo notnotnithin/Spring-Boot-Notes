@@ -1,7 +1,7 @@
 # Spring Boot – @ConditionalOnProperty (Spring Boot #9)
 
 <!-- nav -->
-⬅ [08 Spring Boot – Dynamic Initialized Beans](08_Dynamic_initialized_Beans_Notes.md) · [Index](00_Spring_Boot_Index.md) · [10 Spring Boot – Profiles](10_Profile_Notes.md) ➡
+⬅ [08 Spring Boot – Dynamic Initialized Beans](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/08_Dynamic_initialized_Beans_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [10 Spring Boot – Profiles](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/10_Profile_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1biUukaclNSM6yWQiNDUPzU5OCPuzhcQI/view?usp=drive_link (typed notes), handwritten version https://drive.google.com/file/d/1WCnayljjpiTAxy_nB9y3qHt5lEFIM3wr/view?usp=drive_link.
@@ -143,5 +143,5 @@ Output: `is MySQLConnection object Null: false`, `is NoSQLConnection object Null
 ---
 
 <!-- nav -->
-⬅ [08 Spring Boot – Dynamic Initialized Beans](08_Dynamic_initialized_Beans_Notes.md) · [Index](00_Spring_Boot_Index.md) · [10 Spring Boot – Profiles](10_Profile_Notes.md) ➡
+⬅ [08 Spring Boot – Dynamic Initialized Beans](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/08_Dynamic_initialized_Beans_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [10 Spring Boot – Profiles](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/10_Profile_Notes.md) ➡
 <!-- nav -->

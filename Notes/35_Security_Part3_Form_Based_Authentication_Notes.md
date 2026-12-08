@@ -1,10 +1,10 @@
 # Spring Boot – Security, Part 3: Form Based Authentication and Role Based Access (Spring Boot #35)
 
 <!-- nav -->
-⬅ [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](34_Security_Part2_User_Creation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [36 Spring Boot – Security, Part 4: Basic Authentication](36_Security_Part4_Basic_Authentication_Notes.md) ➡
+⬅ [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [36 Spring Boot – Security, Part 4: Basic Authentication](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md) ➡
 <!-- nav -->
 
-Sources: https://drive.google.com/file/d/1HKMoc-gPt8Sv05ePDcJmRg_XXA2_h1Ua/view?usp=drive_link (the same single Drive file as [34 User Creation](34_Security_Part2_User_Creation_Notes.md), titled "Security Part 2 and Part 3"; this note covers its form login half), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). Everything below was verified on a real server with Spring Boot 3.5.
+Sources: https://drive.google.com/file/d/1HKMoc-gPt8Sv05ePDcJmRg_XXA2_h1Ua/view?usp=drive_link (the same single Drive file as [34 User Creation](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md), titled "Security Part 2 and Part 3"; this note covers its form login half), plus the handwritten Security notes https://drive.google.com/file/d/141vCj7skqYhz12hdTGAyYns6Kw1CFCvG/view?usp=drive_link (covering Security Parts 1 to 9). Everything below was verified on a real server with Spring Boot 3.5.
 
 ## 1. Form login authentication
 
@@ -55,7 +55,7 @@ No session exists at this point, only the user exists. The `/login` API is invok
 
 ![Form login flow](https://raw.githubusercontent.com/notnotnithin/Spring-Boot-Notes/main/Notes/diagrams/35_Security_Part3_Form_Based_Authentication_Notes-01.png)
 
-Within the **Security Filter Chain** the flow is (numbering follows the architecture in [33](33_Security_Part1_Setup_and_Architecture_Notes.md)):
+Within the **Security Filter Chain** the flow is (numbering follows the architecture in [33](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/33_Security_Part1_Setup_and_Architecture_Notes.md)):
 
 1. **`UsernamePasswordAuthenticationFilter`** reads the form and creates an **unauthenticated `UsernamePasswordAuthenticationToken`** (`authenticated = false`).
 2. It passes it to the **`AuthenticationManager`** (`ProviderManager`), which finds that `DaoAuthenticationProvider` supports this token type and **delegates** to it.
@@ -253,12 +253,12 @@ http
 2. **Session management is a big overhead,** and in a **distributed system** it can lead to **scalability issues.**
 3. **Database load:** with multiple servers we might need to store the session in a DB or cache, which again needs memory and lookup time and can cause latency.
 
-These problems are why stateless methods like Basic and JWT exist ([36](36_Security_Part4_Basic_Authentication_Notes.md), [37](37_Security_Part5_JWT_Basics_Notes.md)).
+These problems are why stateless methods like Basic and JWT exist ([36](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md), [37](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/37_Security_Part5_JWT_Basics_Notes.md)).
 
 **In simple words:** form login is like a wristband at a festival: show your ID once at the gate (login) and the server gives you a wristband (`JSESSIONID`) that every stall checks. Easy for you, but the festival has to remember every wristband it has handed out.
 
 ---
 
 <!-- nav -->
-⬅ [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](34_Security_Part2_User_Creation_Notes.md) · [Index](00_Spring_Boot_Index.md) · [36 Spring Boot – Security, Part 4: Basic Authentication](36_Security_Part4_Basic_Authentication_Notes.md) ➡
+⬅ [34 Spring Boot – Security, Part 2: User Creation and Password Encoding](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/34_Security_Part2_User_Creation_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [36 Spring Boot – Security, Part 4: Basic Authentication](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/36_Security_Part4_Basic_Authentication_Notes.md) ➡
 <!-- nav -->

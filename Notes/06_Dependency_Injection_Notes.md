@@ -1,7 +1,7 @@
 # Spring Boot – Dependency Injection (Spring Boot #6)
 
 <!-- nav -->
-⬅ [05 Spring Boot – Bean and its Lifecycle](05_Bean_and_its_Lifecycle_Notes.md) · [Index](00_Spring_Boot_Index.md) · [07 Spring Boot – Bean Scope](07_Bean_Scope_Notes.md) ➡
+⬅ [05 Spring Boot – Bean and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/05_Bean_and_its_Lifecycle_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [07 Spring Boot – Bean Scope](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/07_Bean_Scope_Notes.md) ➡
 <!-- nav -->
 
 Sources: https://drive.google.com/file/d/1X04R94t_JHLABFC58MKL7rgh5XuFSSrK/view?usp=drive_link (typed notes), handwritten versions https://drive.google.com/file/d/1e-kG19FdiHG4t2r2eBwWq6Rp0_vEbYwF/view?usp=drive_link and https://drive.google.com/file/d/1nW3nVdxYPct3mY7jBxTl11QLKcHrJPqr/view?usp=drive_link.
@@ -384,7 +384,7 @@ public class User {
 
 Output: `Offline order initialized`, then `User initialized`.
 
-> Other things that decide: if neither `@Primary` nor `@Qualifier` is used, Spring falls back to matching the **field / parameter name** with the bean name (an `Order onlineOrder` field matches the bean named `onlineOrder`). If one injection point must receive all of them, ask for `List<Order>` or `Map<String, Order>`. For choosing one implementation by configuration, see [08 Dynamic initialized Beans](08_Dynamic_initialized_Beans_Notes.md).
+> Other things that decide: if neither `@Primary` nor `@Qualifier` is used, Spring falls back to matching the **field / parameter name** with the bean name (an `Order onlineOrder` field matches the bean named `onlineOrder`). If one injection point must receive all of them, ask for `List<Order>` or `Map<String, Order>`. For choosing one implementation by configuration, see [08 Dynamic initialized Beans](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/08_Dynamic_initialized_Beans_Notes.md).
 
 ## 4. Summary
 
@@ -400,5 +400,5 @@ Output: `Offline order initialized`, then `User initialized`.
 ---
 
 <!-- nav -->
-⬅ [05 Spring Boot – Bean and its Lifecycle](05_Bean_and_its_Lifecycle_Notes.md) · [Index](00_Spring_Boot_Index.md) · [07 Spring Boot – Bean Scope](07_Bean_Scope_Notes.md) ➡
+⬅ [05 Spring Boot – Bean and its Lifecycle](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/05_Bean_and_its_Lifecycle_Notes.md) · [Index](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/00_Spring_Boot_Index.md) · [07 Spring Boot – Bean Scope](https://github.com/notnotnithin/Spring-Boot-Notes/blob/main/Notes/07_Bean_Scope_Notes.md) ➡
 <!-- nav -->
